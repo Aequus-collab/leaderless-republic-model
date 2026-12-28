@@ -1,0 +1,72 @@
+no,parameter,value_in_the_final_run,support,source_or_note
+1,Growth 2026 to 2034,"IMF baseline 4.2, 4.1, 4.0, 4.0, 4.0, then 3.5; policy scenario 1.0, 4.6, 5.8, 5.7 in 2026 to 2029",sourced,"IMF Country Report 26/43, Annex VII figure 3 and text table 3"
+2,Growth 2035 to 2050,"3.5, last IMF value held constant",indirect,IMF potential growth 3.9 in 2030; the IMF horizon ends in 2034
+3,Inflation,"Baseline 22.2, 19.5, 17.7, 14.7, 13.7, then 13.1; policy scenario 16, 9, 5, 5. Ceiling of the contract: 5",sourced,"IMF Country Report 26/43, Annexes VI and VII; Central Bank of Türkiye medium term target 5 percent"
+4,Real cost of debt,1.8 in the first scenario; measured Turkish rates in the second and third,indirect,IMF debt analysis 2031 to 2034 (general government); Ministry of Treasury and Finance interest and debt series
+5,"Interest on foreign and domestic debt, exchange rate effect","Foreign debt real 3.24 percent, domestic debt real 3.65 percent (medians 2007 to 2015); foreign share 0.5312; domestic effective rate 39.14 percent in 2025",sourced,"Calculated from Ministry of Treasury and Finance, World Bank and FRED series (d48_doviz_faiz.py)"
+6,Path from the 2025 interest rate to its later level,Straight line to 2035,method choice,No source; named as a choice
+7,Stock-flow adjustment,0,indirect,IMF residual 0.0 to 0.6 in 2029 to 2034; zero is favourable to the contract
+8,"Spending other than interest, and the primary balance",Held at the 2025 share of national income,indirect,IMF debt analysis: nearly constant from 2029 to 2034
+9,Growth of the indirect tax base,In step with national income,not searched,No source searched
+10,Official cars,All sold,decision,"Author's decision D34. Comparison: US GAO 2011 to 2015, between 15 percent less and 8 percent more"
+11,Whole fuel budget as a saving,Not used,none found,Share of vehicles in fuel spending unknown
+12,Saving on public buildings,28 percent,indirect,"United Kingdom central government office space, 2010 to 2018 (Cabinet Office); floor space applied to cost"
+13,Saving on official entertainment,0,none found,No consistent rate found; left out
+14,Saving on staff through digital offices,0,none found,No study separates the effect of digital offices; left out
+15,Moving public tasks to civil society,0 net,none found,No list of tasks
+16,Spending outside the core areas,Ends over 7 years,decision,Doctrine and decision D35; amounts from the Ministry's 2025 accounts
+17,Cuts in transport investment and research,Not used,none found,No source for a rate
+18,Which spending is core and which is not,See data/processed/d35_fonksiyonel_esleme.csv,decision,Decision D35
+19,Farm support,"Kept, 0.69 percent of national income",decision,Decision D47; amount from the Ministry's accounts. Comparison: OECD Agricultural Policy Monitoring 2025
+20,Foreign economic aid,"Kept, 0.028 percent of national income",sourced,Ministry accounts 2025; OECD Development Co-operation Profiles
+21,Religious services,"0.180 percent of national income, to zero over 5 years in the run",sourced,"Amount from the Ministry's accounts; timetable is decision D45, changed after the run"
+22,Land tax,"Three times the property tax rates, 0.179 percent of national income",indirect,"Rates from Law 1319; the multiplier is a design choice. Comparison: OECD Revenue Statistics 2026, table 3.12"
+23,Collection rate of the property tax,1.0,not searched,No data on assessments; the choice makes the base smaller
+24,Revenue of the taxes to be removed,2025 collections,sourced,"Ministry of Treasury and Finance, budget revenue, second level detail"
+25,Narrow definition of basic goods,Contract's list matched to the household survey,decision,"Doctrine; Turkish Statistical Institute, Household Budget Survey"
+26,How far the removal of a tax lowers prices,"Standard VAT about 100 percent, reduced rates about 30, fuel about 100",indirect,"Benedek and others, IMF WP 15/214; Benzarti and others 2020; Marion and Muehlegger 2011. Affects households only"
+27,Share of consumption duty inside the VAT base borne by final buyers,"1.0 for vehicles, durables, sweetened drinks, tobacco and alcohol; 0.5 to 1.0 for fuel",indirect,"Law 3065, articles 24 and 30/b; no source for the fuel range"
+28,Share of income tax that depends on the schedule,0.629,indirect,"2024 collections, reported by the press (Sözcü, 20 January 2025)"
+29,Revenue of the tax on interest,"437,580 to 1,206,660 million lira",indirect,Total from the Ministry's accounts; the breakdown is an estimate
+30,Order in which taxes leave and earliest year,See scripts/t5_tur5.py,decision,Decision D36
+31,Reaction of vehicle sales to price,-0.77 and -1.99,indirect,"Norwegian registration tax, Environmental and Resource Economics 2021, doi 10.1007/s10640-021-00578-6. Separate table; not in the debt path"
+32,Cut in tobacco and alcohol duty,At least 50 percent,decision,Decision D45
+33,Fund for quitting tobacco and alcohol,2 percent of the remaining duty,indirect,"Thai Health Promotion Foundation, law of 2001"
+34,Base of the turnover tax,1.755 times national income,indirect,"Sector balance sheets 2024 (Turkish Statistical Institute and Central Bank), reported by the press, carried to 2025"
+35,Rate of the turnover tax,3.5 to 5 by formula; fixed rates from 3.0 to 4.5 for comparison,sourced,"Solved by the model. Comparison: Ohio 0.26 percent, Washington up to 3.3 (Tax Foundation 2024)"
+36,Interest-free loans,0,none found,No source for a permanent stock; left out
+37,Family package,"1.85 percent of national income, over 7 years",indirect,OECD Family Database PF1.1: OECD average 2.35 percent (2021); Türkiye 0.5 as reported by the press
+38,Effect of the family package on births,0,none found,Luci-Greulich and Thévenon 2013 find a limited effect; no usable rate
+39,Value of voluntary hours,0,none found,No figure that can be turned into a share of national income; left out
+40,Education and research,40 percent of the money set free,decision,"Doctrine, Article 8"
+41,Communication quota,Spending of the poorest fifth,sourced,"Turkish Statistical Institute, Household Budget Survey 2025; the definition is a design choice"
+42,Revenue from a smaller informal economy,0,none found,No source for the rate of capture; left out
+43,Real return of the fund,3 percent,sourced,Norwegian fiscal rule
+44,Shock to the fund,-14.11 percent,sourced,"Norges Bank Investment Management, return of 2022"
+45,Money entering the fund,0.084 percent of national income a year for 7 years,indirect,"Sale of public bank shares, see 46"
+46,Sale of public bank shares,0.59 percent of national income in total,indirect,Company ownership tables and market values reported by brokers and the press; lost dividends not deducted
+47,Capital injected into public banks,Not modelled,indirect,Press reports 2019 to 2023
+48,Duty losses of public banks,Inside 2025 spending,indirect,"Press reports for 2024, two sources that differ"
+49,Share of public banks in the sector,"46.7 to 47.5 percent of assets, late 2025",indirect,"Banking regulator, reported by the press. Not used in the debt path"
+50,Cost of administering state foundations,40 percent of yearly gross income,sourced,"Law 7565, Official Gazette of 5 December 2025"
+51,Number of mosques,"88,537 or 89,445",indirect,Two press reports. Not used in the debt path
+52,Fiscal Oversight Board,Institutional design,indirect,"OECD Principles for Independent Fiscal Institutions, 2014"
+53,Reaction of the turnover rate to interest,"0.10, at most 0.25 a year",none found,No source for the coefficients. Comparison: Swiss debt brake
+54,Surcharge on pay gaps inside firms,Revenue not counted,indirect,Portland pay ratio surtax; Mondragon cooperatives
+55,Yearly spending of foundations,5 percent of assets,sourced,26 U.S.C. 4942; decision D49 to follow it
+56,Ceiling on interest,5 percent of spending,decision,"Doctrine, Article 6"
+57,Transfer from the fund,"At most 3 percent, nothing below the real principal",decision,Decision on the fund rule; the 3 percent follows Norway
+58,Household share of the duty on fuel inside the VAT base,Range 0.5 to 1.0,none found,Input-output tables could not be obtained
+59,VAT rates and scale of the basic basket,"1, 10 and 20 percent by group; household energy and water 15.9 to 28.7 percent of housing",indirect,VAT decree 2007/13033 with later changes; consumer price weights reported by the press
+60,Time needed to sell public bank shares,7 years,indirect,"Lloyds about 4 years, NatWest about 17"
+61,Ceiling on a single bank shareholder,10 percent threshold,indirect,"Banking Law 5411, article 18"
+62,Task of public banks,Defined and published,sourced,"OECD Guidelines on Corporate Governance of State-Owned Enterprises, 2024"
+63,Results in education,"PISA, TIMSS and EF EPI scores",sourced,OECD; TIMSS 2023; EF EPI 2025. Not used in the debt path
+64,Effect of teaching in two languages,Not used in the debt path,indirect,"Meta-analyses, read in summary"
+65,Number and pay of teachers,Not used in the debt path,indirect,Ministry of National Education; OECD Education at a Glance 2026; TALIS 2024
+66,Surplus goes first to removing old taxes,Rule,decision,Decision D53
+67,Share of the corporate tax borne by consumers,41 percent,sourced,"Baker, Sun and Yannelis 2019; Dedola, Osbat and Reinelt, ECB WP 2681 (about 40)"
+68,Share of the turnover tax that ends in prices,"40, 70 and 100 percent",none found,No direct measurement found; results given as a range
+69,Collections of corporate and income tax,Corporate tax 1.94 percent of national income in 2025,sourced,"Ministry of Treasury and Finance, budget results 2025"
+70,Total of tax exemptions,Not used in the debt path,indirect,"Budget documents, read in summary at the time of the audit; the figure in the book was checked later"
+71,Corruption indices,Not used in the debt path,sourced,"Transparency International, Corruption Perceptions Index 2025; World Governance Indicators"

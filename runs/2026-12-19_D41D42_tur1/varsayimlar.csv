@@ -1,0 +1,10 @@
+ad,deger,tur,kaynak
+TDH ve doğum 2025,"1,42; 895.374",resmi,"TÜİK Doğum İstatistikleri 2025, basın aktarımı"
+aile ve çocuk yardımı 2025,35808.857 milyon TL,resmi (yalnız Fkod3 10.4),HMB Muhasebat; SGK ve diğer kalemlerdeki aile harcaması N/A
+doğurganlık tepkisi,"0 / 0,05 / 0,10 TDH per GSYİH %1",varsayım,"Macaristan: TDH 2011 1,23, 2021 1,61, 2024 1,38 (OSW); artışın büyük kısmı zamanlama etkisi (AEI derlemesi); OECD 18 ülke: nakit ve 3 yaş altı bakım etkili (Luci-Greulich ve Thévenon 2013, büyüklük alınmadı)"
+temel TDH yolu,"sabit 1,42; ana nüfusu sabit",varsayım,TÜİK projeksiyonu bu turda alınmadı
+paket,"0,5 / 1 / 1,5 GSYİH %",seçenek,
+gönüllülük kredisi,"0,05-0,10 GSYİH %",varsayım,tasarruf etkisi N/A
+ücret dağılımı,"log-normal sigma 0.805, medyan 1,3 x asgari, en düşük ücret asgari",varsayım + resmi (Gini),log-normal üst kuyruğu az gösterir; şirket içi oran verisi Türkiye için N/A
+sıkıştırma,tavan üstü fazlanın %25 ya da %50'si alt yarıya,varsayım,
+ciro eki tabanı,"tavanı aşan şirketlerin ciro payı 0,1 / 0,3",varsayım,"Portland: 100:1'de %10, 250:1'de %25 ek (iş lisans vergisine)"

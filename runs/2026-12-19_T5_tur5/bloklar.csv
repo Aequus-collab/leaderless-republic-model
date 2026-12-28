@@ -1,0 +1,15 @@
+kayip_bandi,blok,gsyih_yuzde,en_erken_yil_no
+alt,1 ÖİV,0.075,1
+alt,2 taşıt ÖTV yumuşatma,0.344,1
+alt,3 temel KDV (a),0.436,1
+alt,4 faiz vergisi,0.694,2
+alt,5 kalan taşıt ÖTV,1.031,3
+alt,6 petrol + dayanıklı + kola ÖTV,1.156,3
+alt,7 tütün + alkol ÖTV,1.002,5
+ust,1 ÖİV,0.075,1
+ust,2 taşıt ÖTV yumuşatma,0.75,1
+ust,3 temel KDV (a),1.969,1
+ust,4 faiz vergisi,1.915,2
+ust,5 kalan taşıt ÖTV,0.75,3
+ust,6 petrol + dayanıklı + kola ÖTV,1.261,3
+ust,7 tütün + alkol ÖTV,1.093,5

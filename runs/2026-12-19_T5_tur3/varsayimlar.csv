@@ -1,0 +1,29 @@
+ad,deger,etiket,kaynak
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,tahmin,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv"
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",varsayım,IMF ufku 2031'de bitiyor
+büyüme kötümser,"baz eksi 1,5 puan",varsayım,
+büyüme iyimser,"baz artı 1,0 puan",varsayım,
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,tahmin,IMF WEO; deflatör eşitliği varsayım
+enflasyon baz,2035'te yüzde 3'e doğrusal,varsayım,doktrin bandı yüzde 2-4 ortası
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,varsayım,
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,varsayım,
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,varsayım,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 gerçekleşme (resmi) sabit tutuldu
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 (resmi)
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",varsayım,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan"
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),varsayım,
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",varsayım,doktrin Yıl 7 (XLS 3. sayfa)
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,varsayım,arazi değeri N/A
+gider kalemleri 2025,"HMB Muhasebat Ekod4 2025, merkezi yönetim",resmi,data/processed/hmb/hmb_muhasebat_20261218/my_2006_2025_giderler_ekod4__02.csv
+taşıt paketi alt,"kara taşıtı alımı, taşıt kiralama, bakım, lastik, yedek parça, tescil: yüzde 100 kesilir",varsayım,D34: taşıtlar satılır
+taşıt paketi üst,alt + personel servisi kiralama + akaryakıt (3.2.30.2 ve 3.2.30.4) yüzde 100,varsayım,"akaryakıtın taşıt payı N/A; üst sınır tamamını sayar. Hava taşıtı kiralama (13,4 milyar TL) ve güvenlik-savunma taşıtları dışarıda"
+bina paketi,"hizmet binası ve lojman kira, bakım, alım, arsa, yapım, büyük onarım: yüzde 20 (alt) / 50 (üst) kesilir; üste 6.5.60.5 bina kiralaması eklenir",varsayım,6.5.60.5'in içeriği (ör. kiralama modeli tesisler) doğrulanmadı; yalnız üst sınırda
+temsil,yüzde 100 kesilir,varsayım,
+paket takvimi,3 yılda doğrusal,varsayım,D34 'hemen'
+dijitalleşme personel azalması,"personel + SGK devlet primi yüzde 10 (alt) / 25 (üst), 10 yılda doğrusal (doğal ayrılma)",varsayım,OECD/e-devlet tasarruf literatüründen kaynaklı aralık BULUNAMADI (N/A); oranlar kaynaksız varsayım
+memurluktan sivil topluma görev devri,"net etki 0 (gider devlet bütçesinden çıkar, görevin maliyeti başka yerde doğar)",varsayım,devredilecek görevlerin listesi ve maliyeti N/A
+"tek seferlik satış (taşıt, bina)",hesaplanmadı,N/A,"kamu taşıt değeri ve Milli Emlak bina stoku değeri için resmi kaynak bulunamadı; taşıt sayısı 111.599 (Haziran 2024) yalnız basın (BirGün), resmi değil"
+D35 eşleme,Fkod3 2025 -> 11 alan / kesinti adayı / karar bekliyor,"varsayım (öneri, D35)",data/processed/d35_fonksiyonel_esleme.csv
+verimlilik kesintisinin kapsamı,personel kesintisi yalnız çekirdek payına uygulanır: (A + B + ortak idare) / (gider - faiz - transfer) = 0.698,varsayım,"Ekod ile Fkod çapraz tablosu yok; personel fonksiyonlara gider payıyla dağıtıldı. Taşıt, bina, temsil paketleri tamamına uygulandı"
+kesinti adayı senaryosu,"kesinti adayları yüzde 100, 7 yılda doğrusal",varsayım,D35; yalnız 'kesinti_ust_aday' satırlarında
+(c) dağılım eşlemesi,petrol ve motorlu -> ulaştırma; alkol ve tütün -> 02; kola -> gıda; dayanıklı -> mobilya; ÖİV -> iletişim; vergi tamamen tüketiciye yansır,varsayım,t5_tur1 ile aynı; petrol ÖTV'sinin hane dışı (ticari) kısmı ayrılmadı

@@ -1,0 +1,9 @@
+sutun,aciklama,birim,kaynak,ham_dosya,not
+yil,Yil,,,,
+emlak_vergisi,"Emlak vergisi (OECD L_1453 Real estate tax, T_4100)",milyon TL,"OECD Revenue Statistics DSD_REV_OECD@DF_REVTUR, genel yonetim (S13)",data/raw/oecd_api_20261218/oecd_rev_TUR_DF_REVTUR_dogru_kimlik.csv,belediye geliri; merkezi yonetim butcesinde yok
+gayrimenkul_alim_vergisi,"OECD L_4881 Real estate purchase tax (T_4400)",milyon TL,ayni,ayni,
+tapu_harci,"Tapu harci (OECD L_4882 Title deed fees, T_4400)",milyon TL,ayni,ayni,merkezi yonetim harclar icinde
+noter_harci,"Noter harci (OECD L_4883, T_4400)",milyon TL,ayni,ayni,
+veraset_intikal,"Veraset ve intikal vergisi (OECD L_4880, T_4300)",milyon TL,ayni,ayni,
+damga_vergisi,"Damga vergisi (OECD L_1517, T_4400)",milyon TL,ayni,ayni,
+*_gsyih,Ilgili kalem / GSYIH x 100,% GSYIH,GSYIH: m1_panel_TUR.csv gsyih_cari,,

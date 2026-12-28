@@ -1,0 +1,27 @@
+ad,deger,etiket,kaynak
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,tahmin,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv"
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",varsayım,IMF ufku 2031'de bitiyor
+büyüme kötümser,"baz eksi 1,5 puan",varsayım,
+büyüme iyimser,"baz artı 1,0 puan",varsayım,
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,tahmin,IMF WEO; deflatör eşitliği varsayım
+enflasyon baz,2035'te yüzde 3'e doğrusal,varsayım,doktrin bandı yüzde 2-4 ortası
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,varsayım,
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,varsayım,
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,varsayım,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 gerçekleşme (resmi) sabit tutuldu
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 (resmi)
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",varsayım,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan"
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),varsayım,
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",varsayım,doktrin Yıl 7 (XLS 3. sayfa)
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,varsayım,arazi değeri N/A
+tasarruf yolu,"tur 4 ile aynı: taşıt, bina, temsil + arazi 3 yılda; personel 10 yılda; kesinti adayı 7 yılda",varsayım,t5_tur4
+KDV matrahında ÖTV,"3065 md. 24/b: vergi, resim, harç matraha dahil; ÖTV kalkınca ÖTV x KDV oranı kadar KDV de kalkar","resmi (mevzuat, 19 Ara 2026)",mevzuat.gov.tr 3065
+KDV-on-ÖTV kaybı,"ÖTV x 0.2 x nihai pay (0.5, 1.0)",varsayım (nihai pay) + resmi (oran),kalem bazında KDV oranı ve indirim payı N/A
+ÖİV KDV matrahı,dahil edilmez (6802 md. 39): vergi üstüne vergi yok,resmi (mevzuat),mevzuat.gov.tr 6802
+BSMV matrahı,BSMV kendi matrahına girmez (6802 md. 31); bankacılık işlemleri KDV'den istisna,resmi (mevzuat),mevzuat.gov.tr 6802
+harç ve damga vergisi üst üste binmesi,"belge ve işlem bazında var olabilir (ör. tapu harcı ile damga), tahsilat ayrımı yayımlanmıyor: N/A",N/A,HMB Detay2 yalnız toplam veriyor
+faiz vergisi (stopaj + beyan),"437,580 - 1,206,660 milyon TL; banka faiz gideri x mevduat payı x etkin stopaj x (1 + diğer faiz)",tahmin (resmi alt kalem yayımlanmıyor; TEPAV da aynı tespiti yapıyor),"HMB Detay2: GV tevkifatı 2.630.187 milyon TL toplam, alt kırılım yok; SBB 2025 gelir tahmini cetveli de vermiyor"
+kurumların faiz stopajı,kurumlar vergisinden mahsup edilir; kaldırılınca net kayıp tahminden küçük olur (pay N/A),not,
+blok sırası ve başlangıç yılı,"ÖİV, taşıt yumuşatma, temel KDV yıl 1; faiz yıl 2; kalan taşıt, akaryakıt, dayanıklı yıl 3; tütün ve alkol yıl 5",varsayım (yazar notuna göre sıra),D36
+taşıt dilimleri,"4760 (II) sayılı liste binek otomobil oranları; metinde en yüksek oran yüzde 220, yüzde 250 bulunamadı","resmi (mevzuat, 19 Ara 2026)",kanun_4760.txt
+taşıt davranış etkisi,"fiyat oranı (1 + yeni) / (1 + eski), hacim = oran ^ esneklik (-0.5, -1.5); ÖTV öncesi fiyat sabit",varsayım (kaynaksız esneklik),

@@ -1,0 +1,63 @@
+{
+ "kv_gelir_gsyih": 1.943,
+ "s_kv": 0.41,
+ "kaldirma": {
+  "ust_tam": [
+   1.0,
+   1.0
+  ],
+  "alt_asimetrik": [
+   0.3,
+   0.13
+  ]
+ },
+ "p_ciro": [
+  0.4,
+  0.7,
+  1.0
+ ],
+ "ust_tam": {
+  "en_alt_basabas_min": 0.42,
+  "en_alt_basabas_max": 0.53,
+  "pc0.40": {
+   "net_min": 0.16,
+   "net_max": 0.77,
+   "kaybeden": 0,
+   "satir": 18
+  },
+  "pc0.70": {
+   "net_min": -1.95,
+   "net_max": -1.07,
+   "kaybeden": 18,
+   "satir": 18
+  },
+  "pc1.00": {
+   "net_min": -4.06,
+   "net_max": -2.92,
+   "kaybeden": 18,
+   "satir": 18
+  }
+ },
+ "alt_asimetrik": {
+  "en_alt_basabas_min": 0.18,
+  "en_alt_basabas_max": 0.23,
+  "pc0.40": {
+   "net_min": -1.56,
+   "net_max": -1.06,
+   "kaybeden": 18,
+   "satir": 18
+  },
+  "pc0.70": {
+   "net_min": -3.67,
+   "net_max": -2.91,
+   "kaybeden": 18,
+   "satir": 18
+  },
+  "pc1.00": {
+   "net_min": -5.77,
+   "net_max": -4.75,
+   "kaybeden": 18,
+   "satir": 18
+  }
+ }
+}

@@ -1,0 +1,13 @@
+acik,acik_gsyih,olcu,taban,deger,birim
+a_alt,0.51,gereken_emlak_vergisi_kati,bagimsiz,6.69,mevcut tahsilatın katı
+a_alt,0.51,oranlar_3_kat_kapatma_payi,bagimsiz,35.1,% açık
+a_alt,0.51,gereken_ek_efektif_oran,alt_binde6,3.416,% vergi değeri / yıl
+a_alt,0.51,gereken_ek_efektif_oran,ust_binde1,0.569,% vergi değeri / yıl
+a_ust,2.04,gereken_emlak_vergisi_kati,bagimsiz,23.77,mevcut tahsilatın katı
+a_ust,2.04,oranlar_3_kat_kapatma_payi,bagimsiz,8.8,% açık
+a_ust,2.04,gereken_ek_efektif_oran,alt_binde6,13.662,% vergi değeri / yıl
+a_ust,2.04,gereken_ek_efektif_oran,ust_binde1,2.277,% vergi değeri / yıl
+b,10.05,gereken_emlak_vergisi_kati,bagimsiz,113.18,mevcut tahsilatın katı
+b,10.05,oranlar_3_kat_kapatma_payi,bagimsiz,1.8,% açık
+b,10.05,gereken_ek_efektif_oran,alt_binde6,67.307,% vergi değeri / yıl
+b,10.05,gereken_ek_efektif_oran,ust_binde1,11.218,% vergi değeri / yıl

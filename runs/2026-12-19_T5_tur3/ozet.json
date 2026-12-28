@@ -1,0 +1,45 @@
+{
+ "paket_gsyih_alt_ust": {
+  "tasit": [
+   0.039,
+   0.107
+  ],
+  "bina": [
+   0.035,
+   0.133
+  ],
+  "temsil": [
+   0.003,
+   0.003
+  ]
+ },
+ "personel_sgk_taban_gsyih": 6.488,
+ "personel_tasarruf_gsyih_alt_ust": [
+  0.453,
+  1.133
+ ],
+ "cekirdek_pay": 0.6983,
+ "grup_gsyih": {
+  "B": 2.181,
+  "belirsiz": 0.827,
+  "kesinti_adayi": 2.125,
+  "ortak_idare": 0.075,
+  "karar_bekliyor": 2.457,
+  "faiz": 3.278,
+  "transfer": 2.025,
+  "A": 10.264
+ },
+ "kesinti_adayi_gsyih": 2.125,
+ "toplam_tasarruf_gsyih_alt_ust": [
+  0.53,
+  1.376
+ ],
+ "aciklar_gsyih": {
+  "a_alt": 0.51,
+  "a_ust": 2.044,
+  "b": 10.048,
+  "c": 3.287
+ },
+ "kur_tl_usd_2025": 39.454813,
+ "gsyih_milyon_tl": 63020905.8239
+}

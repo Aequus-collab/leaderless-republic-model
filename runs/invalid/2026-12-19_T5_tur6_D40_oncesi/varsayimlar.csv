@@ -1,0 +1,22 @@
+ad,deger,etiket,kaynak
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,tahmin,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv"
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",varsayım,IMF ufku 2031'de bitiyor
+büyüme kötümser,"baz eksi 1,5 puan",varsayım,
+büyüme iyimser,"baz artı 1,0 puan",varsayım,
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,tahmin,IMF WEO; deflatör eşitliği varsayım
+enflasyon baz,2035'te yüzde 3'e doğrusal,varsayım,doktrin bandı yüzde 2-4 ortası
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,varsayım,
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,varsayım,
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,varsayım,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 gerçekleşme (resmi) sabit tutuldu
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 (resmi)
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",varsayım,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan"
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),varsayım,
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",varsayım,doktrin Yıl 7 (XLS 3. sayfa)
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,varsayım,arazi değeri N/A
+ücret dağılımı,"log-normal, sigma 0.805 (Gini 0.431), medyan (1.0, 1.3, 1.6) x brüt asgari ücret","varsayım + resmi (Gini, asgari ücret)",TÜİK th1; ücret dağılımı yayımlanmıyor (GİB beyan dağılımına erişilemedi)
+GV tarifeye bağlı kısım,"(GV toplam - faiz vergisi) x (0.7, 0.9)",varsayım,HMB Detay2 tevkifatı kaynağına göre kırmıyor
+2025 net satış,2024 net satış x (GSYİH 2025 / GSYİH 2024),tahmin,sektör bilançoları 2025 henüz yok
+ciro vergisi kapsamı,"sektör bilançoları finans dışı firmalar; KV ise bankaları da içerir: oran üst sınır yönünde yanlı değil, kapsam farkı not edildi",not,
+faizsiz kredi,"stok (1.0, 3.0) % GSYİH, 5 yılda kurulur; maliyet = stok x örtük faiz (2025: 22.2; HMB nakit maliyet Aralık 2025 38.8)",varsayım (stok) + resmi (faiz),öncelikli harcama: tasarruftan önce düşülür
+GV bloğu,"medyan 1,3 x asgari ücret, istisna var; alt kayıp bandında küçük, üst bantta büyük kayıp",varsayım,

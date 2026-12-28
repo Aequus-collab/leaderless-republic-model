@@ -1,0 +1,63 @@
+fkod,ad,milyon_tl_2025,grup,alan_no,alan,not
+1.1.1,Yasama ve Yürütme Organları Hizmetleri,21752.9,B,11,siyasi katılım ve seçim,yasama ve yürütme
+1.1.2,Finansal ve Mali İşler ve Hizmetler,85674.1,B,9,sağlam para ve mali kural,finansal ve mali işler
+1.1.3,Dışişleri Hizmetleri,44228.6,B,8,dış savunma ve dış ilişkiler,dışişleri
+1.1.9,"Sınıflandırmaya Girmeyen Yasama ve Yürütme organları, Finansal ve Mali İşler, Dışişleri Hizmetleri",17242.5,belirsiz,,,
+1.2.0,Dış Ekonomik Yardım Hizmetleri,17617.5,kesinti_adayi,,,dış ekonomik yardım
+1.3.1,Genel Personel Hizmetleri,47045.5,ortak_idare,,,genel personel hizmetleri
+1.3.2,Genel Planlama ve İstatistik Hizmetleri,16769.9,B,10,"dijital kimlik, mahremiyet, açık veri",planlama ve istatistik (açık veri)
+1.3.9,Diğer Genel Hizmetler,393975.0,belirsiz,,,diğer genel hizmetler; içerik ayrıştırılmadı
+1.4.0,Temel Araştırma Hizmetleri,46559.2,karar_bekliyor,,,temel araştırma
+1.5.0,Borç Yönetimi Hizmetleri,2065908.7,faiz,,,borç yönetimi
+1.6.0,Genel Nitelikli Transferlere İlişkin Hizmetler,1276233.4,transfer,,,genel nitelikli transferler (yerel yönetim payları dahil)
+1.8.0,Genel Kamu Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri,31613.4,karar_bekliyor,,,Ar-Ge
+1.9.0,Sınıflandırmaya Girmeyen Genel Kamu Hizmetleri,40406.9,belirsiz,,,
+2.1.0,Askeri  Savunma Hizmetleri,856314.2,B,8,dış savunma ve dış ilişkiler,askeri savunma
+2.2.0,Sivil Savunma Hizmetleri,4832.0,A,6,can-mal ve afet güvenliği,sivil savunma
+2.3.0,Dış Askeri Yardım Hizmetleri,1386.7,kesinti_adayi,,,dış askeri yardım
+2.8.0,Savunmaya İlişkin Araştırma ve Geliştirme Hizmetleri,7570.8,B,8,dış savunma ve dış ilişkiler,savunma Ar-Ge
+2.9.0,Sınıflandırmaya Girmeyen Savunma Hizmetleri,22116.0,B,8,dış savunma ve dış ilişkiler,
+3.1.0,Güvenlik Hizmetleri,668851.3,A,6,can-mal ve afet güvenliği,güvenlik (genel ve trafik)
+3.2.0,Yangından Korunma Hizmetleri,0.0,A,6,can-mal ve afet güvenliği,yangından korunma
+3.3.0,Mahkeme Hizmetleri,171223.2,B,7,adalet ve temel haklar,mahkemeler
+3.4.0,Cezaevi İdaresi Hizmetleri,148587.0,B,7,adalet ve temel haklar,cezaevleri
+3.8.0,Kamu Düzeni ve Güvenliğe İlişkin Araştırma ve Geliştirme Hizmetleri,0.0,A,6,can-mal ve afet güvenliği,
+3.9.0,Sınıflandırmaya Girmeyen Kamu Düzeni ve Güvenlik Hizmetleri,78060.7,A,6,can-mal ve afet güvenliği,sınıflandırılmayan kamu düzeni
+4.1.1,Genel Ekonomik ve Ticari  İşler ve Hizmetler,193092.6,kesinti_adayi,,,genel ekonomik ve ticari işler (iş hayatı teşvikleri)
+4.1.2,İşgücü İşleri ve Hizmetleri,31461.8,A,5,asgari gelir güvencesi,işgücü işleri (işsizlik güvencesi ile bağlantılı)
+4.2.1,Tarım Hizmetleri,436838.2,A,1,yaşam eşiği (temiz ve ucuz gıda),tarım destekleri; D47, 19 Ara 2026: temiz ve ucuz gıda için sübvansiyon şart
+4.2.2,Ormancılık Hizmetleri,56924.0,A,6,can-mal ve afet güvenliği,ormancılık (yangın ve afet payı); tamamı afet değil
+4.3.0,Yakıt ve Enerji Hizmetleri,415020.9,kesinti_adayi,,,"yakıt ve enerji (KİT, ticari faaliyet); hane enerji desteği payı N/A"
+4.4.0,"Madencilik, İmalat ve İnşaat Hizmetleri",63970.2,kesinti_adayi,,,"madencilik, imalat, inşaat (ticari faaliyet)"
+4.5.0,Ulaştırma Hizmetleri,729733.7,karar_bekliyor,,,ulaştırma altyapısı
+4.6.0,İletişim Hizmetleri,13160.7,karar_bekliyor,,,iletişim
+4.7.0,Diğer Endüstriler,201406.2,karar_bekliyor,,,diğer endüstriler; çok amaçlı geliştirme projeleri (su ve baraj payı N/A)
+4.8.0,Ekonomik Faaliyetlere İlişkin Araştırma ve Geliştirme Hizmetleri,15000.3,karar_bekliyor,,,ekonomik Ar-Ge
+4.9.0,Sınıflandırmaya Girmeyen Ekonomik İşler ve Hizmetler,305.1,kesinti_adayi,,,
+5.0.0,V-ÇEVRE KORUMA HİZMETLERİ,28567.6,karar_bekliyor,,,çevre koruma
+6.1.0,İskan İşleri ve Hizmetleri,179398.1,A,1,"yaşam eşiği (gıda, su, enerji, barınma)",iskan (barınma)
+6.2.0,Toplum Refahı Hizmetleri,22991.1,A,1,"yaşam eşiği (gıda, su, enerji, barınma)",toplum refahı
+6.3.0,Su Temini İşleri ve Hizmetleri,18324.1,A,1,"yaşam eşiği (gıda, su, enerji, barınma)",su temini
+6.4.0,Sokak ve Caddelerin Aydınlatılması Hizmetleri,30379.1,karar_bekliyor,,,sokak aydınlatma
+6.9.0,Sınıflandırmaya Girmeyen İskan ve Toplum Refahı Hizmetleri,6500.0,belirsiz,,,
+7.0.0,VII-SAĞLIK HİZMETLERİ,1229689.7,A,2,sağlık,sağlık (tamamı; temel dışı tedavi payı N/A)
+8.1.0,Dinlenme ve Spor Hizmetleri,46962.0,kesinti_adayi,,,spor
+8.2.0,Kültür Hizmetleri,75948.9,kesinti_adayi,,,kültür
+8.3.0,Yayın ve Yayım Hizmetleri,4016.7,kesinti_adayi,,,yayın
+8.4.0,Din Hizmetleri,113732.6,kesinti_adayi,,,din hizmetleri
+8.9.0,"Sınıflandırmaya Girmeyen Dinlenme, Kültür ve Din Hizmetleri",14784.9,kesinti_adayi,,,
+9.1.1,Okul Öncesi Eğitim Hizmetleri,34327.3,A,3,temel eğitim ve erken çocukluk,okul öncesi
+9.1.2,İlköğretim Hizmetleri,645924.8,A,3,temel eğitim ve erken çocukluk,ilköğretim
+9.2.0,Ortaöğretim Hizmetleri,433757.2,A,3,temel eğitim ve erken çocukluk,ortaöğretim (12 yıl zorunlu eğitim)
+9.4.0,Yükseköğretim Hizmetleri,392138.1,kesinti_adayi,,,yükseköğretimin kamu payı
+9.5.0,Seviyeye Göre Sınıflandırılamayan Eğitim Hizmetleri,78363.3,A,3,temel eğitim ve erken çocukluk,seviyeye göre sınıflanamayan eğitim
+9.6.0,Eğitime Yardımcı Hizmetleri,208209.8,A,3,temel eğitim ve erken çocukluk,eğitime yardımcı (yükseköğretim burs ve yurt payı N/A)
+9.8.0,Eğitime İlişkin Araştırma ve Geliştirme Hizmetleri,15336.4,karar_bekliyor,,,eğitim Ar-Ge
+9.9.0,Sınıflandırmaya Girmeyen Eğitim Hizmetleri,63057.6,belirsiz,,,
+10.1.0,Hastalık ve Malullük Yardım Hizmetleri,97927.5,A,5,asgari gelir güvencesi,malullük
+10.2.0,Yaşlılık Yardımı Hizmetleri,17758.5,A,5,asgari gelir güvencesi,yaşlılık
+10.4.0,Aile ve Çocuk Yardımı Hizmetleri,35808.9,A,4,çocukluk güvenliği ve güvenli doğum,aile ve çocuk
+10.5.0,İşsizlik Yardımı Hizmetleri,83317.0,A,5,asgari gelir güvencesi,işsizlik
+10.6.0,İskan Yardımı Hizmetleri,2.9,A,1,"yaşam eşiği (gıda, su, enerji, barınma)",iskan yardımı
+10.7.0,Sosyal Güvenliği Bulunmayanlara Sağlanan Hizmetler,207706.5,A,5,asgari gelir güvencesi,sosyal güvenliği bulunmayanlar
+10.9.0,Sınıflandırmaya Girmeyen Sosyal Güvenlik ve Sosyal Yardım Hizmetleri,2334606.1,A,5,asgari gelir güvencesi,sınıflandırılmayan sosyal güvenlik (büyük ölçüde SGK açık finansmanı ve emeklilik)

@@ -1,0 +1,9 @@
+sutun,aciklama,birim
+ortuk_yil_sonu_kur,Örtük yıl sonu kur = HMB dış borç stoku TL / HMB dış borç stoku ABD doları (Aralık),TL / ABD doları (döviz sepetinin ABD doları karşılığı)
+borc_artisi,Merkezi yönetim toplam borç stoku yıllık değişimi,milyon TL
+acik,"Bütçe açığı = eksi bütçe dengesi (merkezi yönetim, nakit)",milyon TL
+kur_etkisi,Döviz cinsi stok(t-1) x (örtük kur(t)/örtük kur(t-1) - 1); dış borç sepetinin kuru bütün döviz cinsi stoka uygulanır,milyon TL
+tufe_endeksli_etkisi,"TÜFE'ye endeksli stok(t-1) x yıllık ortalama TÜFE değişimi (Dünya Bankası); Aralık-Aralık endeks katsayısı elde yok, yaklaşık",milyon TL
+diger_aciklanamayan,Kalan: borç artışı - açık - kur etkisi - TÜFE endeksli etkisi,milyon TL
+*_gsyih,Aynı kalemin cari GSYİH'ya oranı (Dünya Bankası NY.GDP.MKTP.CN),% GSYİH
+kaynak,data/processed/hmb/hmb_kamu_finansmani_20261218/my_borc_stoku_doviz_faiz_yapisi__25.csv ; data/processed/hmb/hmb_kamu_finansmani_20261218/my_dis_borc_stoku__03.csv ; data/processed/m1_panel_TUR.csv,

@@ -1,0 +1,12 @@
+{
+ "ciro": {
+  "satis_2025_tahmin_milyon_tl": 110594516,
+  "gerekli_ciro_orani_yuzde": 1.107,
+  "faaliyet_kar_marji_tum": 4.79,
+  "ciro_vergisi_kara_orani_tum": 23.1,
+  "faaliyet_kar_marji_imalat": 7.34,
+  "ciro_vergisi_kara_orani_imalat": 15.1,
+  "satis_gsyih_orani_2024": 1.75
+ },
+ "gv_sigma": 0.805
+}

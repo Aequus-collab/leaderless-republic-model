@@ -1,0 +1,16 @@
+{
+ "tarih": "2026-12-19",
+ "donem_backcast": [
+  2015,
+  2025
+ ],
+ "kipler": [
+  "tek_adim",
+  "dinamik"
+ ],
+ "degisiklik": "TUFE endeksli anapara artisi borc stokuna eklenmez (HMB stoku nominal; olcumle, dipnotla degil)",
+ "model": "tur 3 ile ayni (m1_tur3.model3), endeks terimi 0",
+ "model_notu": "nakit_tahakkuk + borclanma_disi_finansman = resmi denge + gozlenen net borclanma; muhasebe mutabakatidir",
+ "kabul_esigi": "D32 sıkı: dinamik borc/GSYIH ±2, denge/GSYIH ±0,5",
+ "betik": "scripts/m1_tur6.py"
+}

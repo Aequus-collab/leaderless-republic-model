@@ -1,0 +1,18 @@
+ad,deger,tur,kaynak,etiket
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv",tahmin
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",,IMF ufku 2031'de bitiyor,varsayım
+büyüme kötümser,"baz eksi 1,5 puan",,,varsayım
+büyüme iyimser,"baz artı 1,0 puan",,,varsayım
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,,IMF WEO; deflatör eşitliği varsayım,tahmin
+enflasyon baz,2035'te yüzde 3'e doğrusal,,doktrin bandı yüzde 2-4 ortası,varsayım
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,,,varsayım
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,,,varsayım
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı,varsayım
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",,HMB 2025 gerçekleşme (resmi) sabit tutuldu,varsayım
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",,HMB 2025 (resmi),varsayım
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan",varsayım
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),,,varsayım
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",,doktrin Yıl 7 (XLS 3. sayfa),varsayım
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,,arazi değeri N/A,varsayım
+fon,"reel getiri 3, giriş 0,5 GSYİH %, 10. yıl -20 şok","varsayım (giriş, şok); 3 kaynaklı",T3T8 tur 1,
+ciro tabanı,"satış/GSYİH 175.5, davranışsız",tahmin,T5 tur 7,

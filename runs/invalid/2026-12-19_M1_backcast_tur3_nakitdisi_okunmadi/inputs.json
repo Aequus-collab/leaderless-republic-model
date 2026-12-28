@@ -1,0 +1,18 @@
+{
+ "tarih": "2026-12-19",
+ "donem_backcast": [
+  2015,
+  2025
+ ],
+ "kipler": [
+  "tek_adim",
+  "dinamik"
+ ],
+ "yeni_girdiler": [
+  "data/raw/hmb_m1tur3_20261219/hmb_my_butce_dengesi_ve_finansmani_2006_2026.xls",
+  "data/raw/hmb_m1tur3_20261219/hmb_nakit_disi_ic_borc_stoku.xls"
+ ],
+ "model": "D(t) = D(t-1) - denge_model(t) + kur + endeks + nakit_tahakkuk + borclanma_disi_finansman + nakit_disi_ihrac",
+ "kabul_esigi": "D32: dinamik kipte her yil borc/GSYIH hatasi en fazla 2, denge/GSYIH hatasi en fazla 0,5 puan",
+ "betik": "scripts/m1_tur3.py"
+}

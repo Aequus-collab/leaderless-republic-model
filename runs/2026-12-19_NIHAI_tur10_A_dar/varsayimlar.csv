@@ -1,0 +1,28 @@
+ad,deger,tur,kaynak,etiket
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv",tahmin
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",,IMF ufku 2031'de bitiyor,varsayım
+büyüme kötümser,"baz eksi 1,5 puan",,,varsayım
+büyüme iyimser,"baz artı 1,0 puan",,,varsayım
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,,IMF WEO; deflatör eşitliği varsayım,tahmin
+enflasyon baz,2035'te yüzde 3'e doğrusal,,doktrin bandı yüzde 2-4 ortası,varsayım
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,,,varsayım
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,,,varsayım
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı,varsayım
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",,HMB 2025 gerçekleşme (resmi) sabit tutuldu,varsayım
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",,HMB 2025 (resmi),varsayım
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan",varsayım
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),,,varsayım
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",,doktrin Yıl 7 (XLS 3. sayfa),varsayım
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,,arazi değeri N/A,varsayım
+fon,"reel getiri 3, giriş 0,5 GSYİH %, 10. yıl -20 şok","varsayım (giriş, şok); 3 kaynaklı",T3T8 tur 1,
+ciro tabanı,"satış/GSYİH 175.5, davranışsız",tahmin,T5 tur 7,
+büyüme ve enflasyon,IMF CR 26/43 baz (Ek VII Şekil 3) ve politika (Metin Tablo 3); 2034 sonrası son değer,TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+bütçe faizi,"IMF senaryosu: DSA etkin faizi 19,5...10,7; tarihsel: TL 2025 etkin 39,14'ten 2035'te (1+3,65)(1+p)-1'e, döviz (1+3,24)(1+2)-1, döviz payı 0,5312 (d48_doviz_faiz.py)",TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+kur değerlemesi,"döviz payı x ((1+p)/(1+2)-1), ayrı satır; ABD enflasyonu 2 = Fed hedefi",TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+GV tarifeye bağlı pay,"0,629, faiz vergisiyle birlikte GV'yi aşmayacak biçimde sınırlı (2024 bütçe verisi, basın aktarımı)",TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+KDV matrahındaki ÖTV,"motorlu (KDVK 30/b), dayanıklı, kola, tütün, alkol için tüketici payı 1,0; akaryakıt 0,5-1,0 (kaynaksız bant)",TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+tasarruf,"yalnız alt bant; bina yüzde 28 (İngiltere 2010-2018), temsil ve personel 0",TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+bırakma fonu,kalan tütün ve alkol ÖTV'sinin yüzde 2'si (ThaiHealth),TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+aile paketi,"GSYİH 1,85, 7 yılda (OECD PF1.1 farkı); varyant 0",TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+fon,"reel getiri 3, şok -14,11 (NBIM 2022), giriş banka satışı 0,59 / 7 yıl",TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,
+"faizsiz kredi, gönüllülük kredisi, kayıt dışılık geliri",0 (kaynak yok),TUR 9 GEÇERLİ (üst satırlar tur 1-8 mirası),runs/KAYNAK_DENETIMI_20261219.md,

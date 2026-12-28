@@ -1,0 +1,27 @@
+{
+ "faiz_vergisi_gsyih_alt_ust": [
+  0.694,
+  1.915
+ ],
+ "kdv_on_otv_gsyih_alt_ust": [
+  0.321,
+  0.642
+ ],
+ "otv_bilesen": {
+  "otv_motorlu": 1.25,
+  "otv_petrol": 0.829,
+  "otv_dayanikli": 0.194,
+  "otv_kola": 0.028,
+  "otv_tutun": 0.68,
+  "otv_alkol": 0.231
+ },
+ "a_kdv": [
+  0.436,
+  1.969
+ ],
+ "tasarruf_tavan_alt_ust": [
+  3.534,
+  5.576
+ ],
+ "gsyih_2025_milyon_tl": 63020906
+}

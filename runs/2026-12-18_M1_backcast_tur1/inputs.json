@@ -1,0 +1,28 @@
+{
+ "tarih": "2026-12-18",
+ "donem": [
+  2015,
+  2025
+ ],
+ "kipler": [
+  "tek_adim",
+  "dinamik"
+ ],
+ "baslangic_borc_2014_milyon_tl": 612517.160618372,
+ "gozlenen_girdiler": [
+  "7 vergi grubu (HMB Detay2)",
+  "vergi dışı gelir = toplam gelir - vergi gelirleri (HMB Detay2)",
+  "faiz hariç harcama (HMB denge tablosu)",
+  "örtük faiz = faiz(t) / borç(t-1) (HMB denge ve borç stoku)",
+  "cari GSYİH (Dünya Bankası)"
+ ],
+ "model_ciktilari": [
+  "denge",
+  "borç stoku",
+  "borç/GSYİH",
+  "faiz/gider"
+ ],
+ "kabul_esigi": "yok (yazar kararı)",
+ "panel": "data/processed/m1_panel_TUR.csv",
+ "betik": "scripts/m1_baseline.py"
+}

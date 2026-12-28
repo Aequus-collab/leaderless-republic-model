@@ -1,0 +1,18 @@
+{
+ "tarih": "2026-12-19",
+ "donem_backcast": [
+  2015,
+  2025
+ ],
+ "kipler": [
+  "tek_adim",
+  "dinamik"
+ ],
+ "degisiklik": "TUFE endeksli anapara artisi: HMB referans endeksi 31 Aralik degisimi (TUFE Eylul-Ekim, 3 ay gecikme)",
+ "kaynak_formul": "data/raw/m1tur4_tufe_20261219/hmb_tufe_endeksli_yatirimci_kilavuzu_2024_07.pdf bolum 5",
+ "yeni_girdi": "data/raw/m1tur4_tufe_20261219/oecd_TUR_tufe_aylik_endeks.csv",
+ "model": "tur 3 ile ayni (m1_tur3.model3)",
+ "model_notu": "nakit_tahakkuk + borclanma_disi_finansman = resmi denge + gozlenen net borclanma; muhasebe mutabakatidir",
+ "kabul_esigi": "D32 sıkı: dinamik borc/GSYIH ±2, denge/GSYIH ±0,5",
+ "betik": "scripts/m1_tur5.py"
+}

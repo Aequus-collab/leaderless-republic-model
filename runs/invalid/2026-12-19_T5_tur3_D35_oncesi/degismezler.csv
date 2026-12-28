@@ -1,0 +1,5 @@
+degismez,durum,not
+Faiz gideri <= giderin %5'i,koşullu hesaplandı,"results.csv faiz_gider_5_kosullu; tasarruf faiz dışı gideri düşürür, oranı büyütür"
+En alt %10 hane kaybetmiyor,değerlendirilemedi,veri %20'lik dilimde; personel azaltımının ve ikamenin hane etkisi yok
+"Bütçe payları <= %100, varlık fonu, yerel-merkez finansmanı",modellenmedi,M1 kapsamı dışında
+Enflasyon %2-4,"girdi, sonuç değil",t5_tur1 ile aynı

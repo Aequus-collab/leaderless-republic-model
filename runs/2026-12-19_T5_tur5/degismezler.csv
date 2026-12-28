@@ -1,0 +1,5 @@
+degismez,durum,not
+Yıllık açık mali kural içinde (kestikçe indir),yapı gereği sağlandı,"kaldırılan <= tasarruf, her yıl; takvim.csv borca_kalan >= 0"
+Faiz gideri <= giderin %5'i,koşullu hesaplandı,results.csv faiz_gider_5_kosullu
+En alt %10 hane kaybetmiyor,değerlendirilemedi,veri %20'lik dilimde
+Enflasyon %2-4,"girdi, sonuç değil",t5_tur1 ile aynı

@@ -1,0 +1,25 @@
+ad,deger,tur,kaynak,etiket
+fon reel getirisi,0 / 3 / 5 %,"3 kaynaklı (Norveç), 0 ve 5 varsayım","regjeringen.no mali kural, 2017'den beri %3",
+fon girişi,"(0.25, 0.5, 1.0) GSYİH %, her yıl",varsayım,NTE ve çip takası katkısı XLS'te kaynaksız: N/A,
+fon birimi,"GSYİH payı, reel; GSYİH büyümesi fon oranını aşındırmaz varsayımı (basit)",varsayım,,
+eğitim 2025,"2.97 GSYİH %, merkezi yönetim harcamasının %12.8'i",resmi,"HMB Muhasebat Fkod3, IX-Eğitim",
+Ar-Ge 2025 (x.8 fonksiyonları),0.112 GSYİH %,resmi,HMB Fkod3 x.8.0 satırları,
+yerel yönetim eğitim harcaması,N/A,N/A,mahalli idareler fonksiyonel tablosu bu turda alınmadı,
+hane iletişim harcaması 2025,1.198 GSYİH %,resmi,"TÜİK hanehalkı tüketimi COICOP 08, TL/ay x 12",
+iletişim kotası,"en alt %20 hanenin ortalama iletişim harcaması, tüm hanelere",varsayım (tanım),TÜİK HBA 2025 dilim payı,
+vergi/GSYİH 2025,17.53,resmi,HMB merkezi yönetim vergi gelirleri,
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv",tahmin
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",,IMF ufku 2031'de bitiyor,varsayım
+büyüme kötümser,"baz eksi 1,5 puan",,,varsayım
+büyüme iyimser,"baz artı 1,0 puan",,,varsayım
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,,IMF WEO; deflatör eşitliği varsayım,tahmin
+enflasyon baz,2035'te yüzde 3'e doğrusal,,doktrin bandı yüzde 2-4 ortası,varsayım
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,,,varsayım
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,,,varsayım
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı,varsayım
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",,HMB 2025 gerçekleşme (resmi) sabit tutuldu,varsayım
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",,HMB 2025 (resmi),varsayım
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan",varsayım
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),,,varsayım
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",,doktrin Yıl 7 (XLS 3. sayfa),varsayım
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,,arazi değeri N/A,varsayım

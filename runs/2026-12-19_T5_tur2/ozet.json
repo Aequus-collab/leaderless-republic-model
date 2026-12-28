@@ -1,0 +1,21 @@
+{
+ "emlak_vergisi_gsyih": 0.0896,
+ "emlak_vergisi_milyar_usd": 1.43,
+ "tapu_harci_gsyih": 0.2769,
+ "beyan_devir_bedeli_ust_sinir_gsyih": 6.92,
+ "taban_gsyih": {
+  "alt_binde6": 14.93,
+  "ust_binde1": 89.59
+ },
+ "taban_milyar_usd": {
+  "alt_binde6": 238.5,
+  "ust_binde1": 1431.2
+ },
+ "oranlar_3_kat_ek_gelir_gsyih": 0.1792,
+ "birim_fiyat_2025_ort_tl_m2": 41345.1,
+ "birim_kira_2025_ort_tl_m2_ay": 201.11,
+ "brut_kira_getirisi_yuzde": 5.84,
+ "konut_satis_2025_adet": 1760292,
+ "isyeri_satis_2025_adet": 216560,
+ "piyasa_degeri_tabani": "N/A: TÜİK konut stoku ve ortalama m2 yok"
+}

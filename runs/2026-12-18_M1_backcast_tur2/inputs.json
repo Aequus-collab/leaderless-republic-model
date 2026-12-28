@@ -1,0 +1,24 @@
+{
+ "tarih": "2026-12-18",
+ "donem_backcast": [
+  2015,
+  2025
+ ],
+ "donem_ayristirma": [
+  2006,
+  2025
+ ],
+ "kipler": [
+  "tek_adim",
+  "dinamik"
+ ],
+ "yeni_girdiler": [
+  "HMB borç stoku döviz-faiz yapısı 2003-2025 (döviz cinsi stok, TÜFE'ye endeksli stok)",
+  "HMB dış borç stoku milyon ABD doları, Aralık (örtük yıl sonu kur için)",
+  "Dünya Bankası FP.CPI.TOTL.ZG yıllık ortalama TÜFE değişimi"
+ ],
+ "model": "D(t) = D(t-1) - denge_model(t) + kur_etkisi(t) + tufe_endeksli_etkisi(t)",
+ "kabul_esigi": "yok (yazar kararı)",
+ "ayristirma_dosyasi": "data/processed/m1_stok_akis_farki_TUR.csv",
+ "betik": "scripts/m1_stok_akis.py"
+}

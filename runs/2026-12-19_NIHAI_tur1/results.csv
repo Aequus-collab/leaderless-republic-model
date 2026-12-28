@@ -1,0 +1,73 @@
+tur,senaryo,ufuk,kayip_bandi,tasarruf_bandi,T6,ciro_orani,borc_gsyih,faiz_gider,faiz_gelir,kalan_vergi_gsyih,tam_kalkis,egitim_gsyih,egitim_merkezi_payi,enflasyon,fon_aktarim_gsyih
+1,kotumser,7,alt,alt,T6 yok,1.11,32.62,22.02,27.65,3.334,kalkmaz,4.33,16.3,12.61,0.09
+1,kotumser,15,alt,alt,T6 yok,1.11,49.34,24.08,31.06,3.191,kalkmaz,4.38,16.2,8.0,0.183
+1,kotumser,25,alt,alt,T6 yok,1.11,77.46,33.18,48.62,3.191,kalkmaz,4.38,14.5,8.0,0.333
+1,kotumser,7,alt,alt,T6 alt uç,1.11,32.62,22.02,27.65,2.566,kalkmaz,4.33,16.3,12.61,0.09
+1,kotumser,15,alt,alt,T6 alt uç,1.11,49.34,24.08,31.06,2.423,kalkmaz,4.38,16.2,8.0,0.183
+1,kotumser,25,alt,alt,T6 alt uç,1.11,77.46,33.18,48.62,2.423,kalkmaz,4.38,14.5,8.0,0.333
+1,kotumser,7,alt,ust,T6 yok,1.11,32.62,23.11,29.4,2.232,kalkmaz,5.06,19.9,12.61,0.09
+1,kotumser,15,alt,ust,T6 yok,1.11,49.34,25.39,33.27,1.965,kalkmaz,5.2,20.2,8.0,0.183
+1,kotumser,25,alt,ust,T6 yok,1.11,77.46,34.76,52.08,1.965,kalkmaz,5.2,17.9,8.0,0.333
+1,kotumser,7,alt,ust,T6 alt uç,1.11,32.62,23.11,29.4,1.464,kalkmaz,5.06,19.9,12.61,0.09
+1,kotumser,15,alt,ust,T6 alt uç,1.11,49.34,25.39,33.27,1.197,kalkmaz,5.2,20.2,8.0,0.183
+1,kotumser,25,alt,ust,T6 alt uç,1.11,77.46,34.76,52.08,1.197,kalkmaz,5.2,17.9,8.0,0.333
+1,kotumser,7,ust,alt,T6 yok,1.11,32.62,21.66,27.09,7.496,kalkmaz,4.33,16.1,12.61,0.09
+1,kotumser,15,ust,alt,T6 yok,1.11,49.34,23.81,30.61,7.233,kalkmaz,4.38,16.1,8.0,0.183
+1,kotumser,25,ust,alt,T6 yok,1.11,77.46,32.85,47.92,7.233,kalkmaz,4.38,14.4,8.0,0.333
+1,kotumser,7,ust,alt,T6 alt uç,1.11,32.62,21.66,27.09,6.728,kalkmaz,4.33,16.1,12.61,0.09
+1,kotumser,15,ust,alt,T6 alt uç,1.11,49.34,23.81,30.61,6.465,kalkmaz,4.38,16.1,8.0,0.183
+1,kotumser,25,ust,alt,T6 alt uç,1.11,77.46,32.85,47.92,6.465,kalkmaz,4.38,14.4,8.0,0.333
+1,kotumser,7,ust,ust,T6 yok,1.11,32.62,22.71,28.76,6.395,kalkmaz,5.06,19.6,12.61,0.09
+1,kotumser,15,ust,ust,T6 yok,1.11,49.34,25.09,32.76,6.007,kalkmaz,5.2,20.0,8.0,0.183
+1,kotumser,25,ust,ust,T6 yok,1.11,77.46,34.4,51.28,6.007,kalkmaz,5.2,17.8,8.0,0.333
+1,kotumser,7,ust,ust,T6 alt uç,1.11,32.62,22.71,28.76,5.627,kalkmaz,5.06,19.6,12.61,0.09
+1,kotumser,15,ust,ust,T6 alt uç,1.11,49.34,25.09,32.76,5.239,kalkmaz,5.2,20.0,8.0,0.183
+1,kotumser,25,ust,ust,T6 alt uç,1.11,77.46,34.4,51.28,5.239,kalkmaz,5.2,17.8,8.0,0.333
+1,baz,7,alt,alt,T6 yok,1.11,27.71,17.38,20.6,3.304,kalkmaz,4.33,17.2,10.64,0.09
+1,baz,15,alt,alt,T6 yok,1.11,25.46,7.6,8.05,3.118,kalkmaz,4.38,19.3,3.0,0.183
+1,baz,25,alt,alt,T6 yok,1.11,20.51,6.23,6.51,3.118,kalkmaz,4.38,19.6,3.0,0.333
+1,baz,7,alt,alt,T6 alt uç,1.11,27.71,17.38,20.6,2.536,kalkmaz,4.33,17.2,10.64,0.09
+1,baz,15,alt,alt,T6 alt uç,1.11,25.46,7.6,8.05,2.35,kalkmaz,4.38,19.3,3.0,0.183
+1,baz,25,alt,alt,T6 alt uç,1.11,20.51,6.23,6.51,2.35,kalkmaz,4.38,19.6,3.0,0.333
+1,baz,7,alt,ust,T6 yok,1.11,27.71,18.3,21.9,2.202,kalkmaz,5.06,21.0,10.64,0.09
+1,baz,15,alt,ust,T6 yok,1.11,25.46,8.11,8.62,1.892,kalkmaz,5.2,24.2,3.0,0.183
+1,baz,25,alt,ust,T6 yok,1.11,20.51,6.66,6.97,1.892,kalkmaz,5.2,24.5,3.0,0.333
+1,baz,7,alt,ust,T6 alt uç,1.11,27.71,18.3,21.9,1.434,kalkmaz,5.06,21.0,10.64,0.09
+1,baz,15,alt,ust,T6 alt uç,1.11,25.46,8.11,8.62,1.124,kalkmaz,5.2,24.2,3.0,0.183
+1,baz,25,alt,ust,T6 alt uç,1.11,20.51,6.66,6.97,1.124,kalkmaz,5.2,24.5,3.0,0.333
+1,baz,7,ust,alt,T6 yok,1.11,27.71,17.12,20.24,7.406,kalkmaz,4.33,16.9,10.64,0.09
+1,baz,15,ust,alt,T6 yok,1.11,25.46,7.55,8.0,7.013,kalkmaz,4.38,19.2,3.0,0.183
+1,baz,25,ust,alt,T6 yok,1.11,20.51,6.19,6.47,7.013,kalkmaz,4.38,19.5,3.0,0.333
+1,baz,7,ust,alt,T6 alt uç,1.11,27.71,17.12,20.24,6.638,kalkmaz,4.33,16.9,10.64,0.09
+1,baz,15,ust,alt,T6 alt uç,1.11,25.46,7.55,8.0,6.245,kalkmaz,4.38,19.2,3.0,0.183
+1,baz,25,ust,alt,T6 alt uç,1.11,20.51,6.19,6.47,6.245,kalkmaz,4.38,19.5,3.0,0.333
+1,baz,7,ust,ust,T6 yok,1.11,27.71,18.01,21.5,6.305,kalkmaz,5.06,20.7,10.64,0.09
+1,baz,15,ust,ust,T6 yok,1.11,25.46,8.05,8.56,5.788,kalkmaz,5.2,24.1,3.0,0.183
+1,baz,25,ust,ust,T6 yok,1.11,20.51,6.61,6.92,5.788,kalkmaz,5.2,24.4,3.0,0.333
+1,baz,7,ust,ust,T6 alt uç,1.11,27.71,18.01,21.5,5.537,kalkmaz,5.06,20.7,10.64,0.09
+1,baz,15,ust,ust,T6 alt uç,1.11,25.46,8.05,8.56,5.02,kalkmaz,5.2,24.1,3.0,0.183
+1,baz,25,ust,ust,T6 alt uç,1.11,20.51,6.61,6.92,5.02,kalkmaz,5.2,24.4,3.0,0.333
+1,iyimser,7,alt,alt,T6 yok,1.11,25.03,14.23,16.24,3.278,kalkmaz,4.33,17.7,8.09,0.09
+1,iyimser,15,alt,alt,T6 yok,1.11,18.83,4.88,5.02,3.107,kalkmaz,4.38,19.8,3.0,0.183
+1,iyimser,25,alt,alt,T6 yok,1.11,11.36,3.04,3.07,3.107,kalkmaz,4.38,20.1,3.0,0.333
+1,iyimser,7,alt,alt,T6 alt uç,1.11,25.03,14.23,16.24,2.51,kalkmaz,4.33,17.7,8.09,0.09
+1,iyimser,15,alt,alt,T6 alt uç,1.11,18.83,4.88,5.02,2.339,kalkmaz,4.38,19.8,3.0,0.183
+1,iyimser,25,alt,alt,T6 alt uç,1.11,11.36,3.04,3.07,2.339,kalkmaz,4.38,20.1,3.0,0.333
+1,iyimser,7,alt,ust,T6 yok,1.11,25.03,15.01,17.27,2.177,kalkmaz,5.06,21.7,8.09,0.09
+1,iyimser,15,alt,ust,T6 yok,1.11,18.83,5.22,5.38,1.882,kalkmaz,5.2,24.9,3.0,0.183
+1,iyimser,25,alt,ust,T6 yok,1.11,11.36,3.26,3.29,1.882,kalkmaz,5.2,25.3,3.0,0.333
+1,iyimser,7,alt,ust,T6 alt uç,1.11,25.03,15.01,17.27,1.409,kalkmaz,5.06,21.7,8.09,0.09
+1,iyimser,15,alt,ust,T6 alt uç,1.11,18.83,5.22,5.38,1.114,kalkmaz,5.2,24.9,3.0,0.183
+1,iyimser,25,alt,ust,T6 alt uç,1.11,11.36,3.26,3.29,1.114,kalkmaz,5.2,25.3,3.0,0.333
+1,iyimser,7,ust,alt,T6 yok,1.11,25.03,14.04,16.01,7.329,kalkmaz,4.33,17.5,8.09,0.09
+1,iyimser,15,ust,alt,T6 yok,1.11,18.83,4.86,5.0,6.983,kalkmaz,4.38,19.7,3.0,0.183
+1,iyimser,25,ust,alt,T6 yok,1.11,11.36,3.02,3.05,6.983,kalkmaz,4.38,20.0,3.0,0.333
+1,iyimser,7,ust,alt,T6 alt uç,1.11,25.03,14.04,16.01,6.561,kalkmaz,4.33,17.5,8.09,0.09
+1,iyimser,15,ust,alt,T6 alt uç,1.11,18.83,4.86,5.0,6.215,kalkmaz,4.38,19.7,3.0,0.183
+1,iyimser,25,ust,alt,T6 alt uç,1.11,11.36,3.02,3.05,6.215,kalkmaz,4.38,20.0,3.0,0.333
+1,iyimser,7,ust,ust,T6 yok,1.11,25.03,14.81,17.0,6.227,kalkmaz,5.06,21.5,8.09,0.09
+1,iyimser,15,ust,ust,T6 yok,1.11,18.83,5.19,5.35,5.757,kalkmaz,5.2,24.8,3.0,0.183
+1,iyimser,25,ust,ust,T6 yok,1.11,11.36,3.24,3.27,5.757,kalkmaz,5.2,25.2,3.0,0.333
+1,iyimser,7,ust,ust,T6 alt uç,1.11,25.03,14.81,17.0,5.459,kalkmaz,5.06,21.5,8.09,0.09
+1,iyimser,15,ust,ust,T6 alt uç,1.11,18.83,5.19,5.35,4.989,kalkmaz,5.2,24.8,3.0,0.183
+1,iyimser,25,ust,ust,T6 alt uç,1.11,11.36,3.24,3.27,4.989,kalkmaz,5.2,25.2,3.0,0.333

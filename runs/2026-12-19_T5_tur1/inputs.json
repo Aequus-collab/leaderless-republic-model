@@ -1,0 +1,73 @@
+{
+ "tarih": "2026-12-19",
+ "m1_durumu": "M1 kabul edildi (PLANNING D33, tur 6); muhasebe mutabakatı; dinamik borç hatası -1,24 ile +0,34 puan",
+ "baz_yil": 2025,
+ "gsyih_2025_milyon_tl": 63020905.8239,
+ "kur_tl_usd_2025": 39.454813,
+ "borc_gsyih_2025": 21.687956724907274,
+ "faiz_disi_denge_gsyih_2025": 0.38215585695796955,
+ "faiz_disi_gider_gsyih_2025": 19.971209885994497,
+ "faiz_gider_payi_2025": 14.032262507940805,
+ "kayip_b_milyon_tl": 6332249.00134143,
+ "kayip_b_gsyih": 10.047854626265929,
+ "kayip_a_milyon_tl_alt_ust": [
+  321557.29191004066,
+  1020914.2500845391
+ ],
+ "kayip_a_gsyih_alt_ust": [
+  0.5102390828982556,
+  1.6199612441898104
+ ],
+ "kayip_a_olcekli_milyon_tl_alt_ust": [
+  801027.5727209061,
+  1287877.4004265403
+ ],
+ "kayip_a_olcekli_gsyih_alt_ust": [
+  1.2710505541751909,
+  2.043571706229152
+ ],
+ "kalibrasyon_2026_baz": {
+  "faiz_gsyih": 3.781941462375631,
+  "faiz_gider_payi_faiz_disi_gider_sabit": 15.921851407877028,
+  "hmb_program_2026": "faiz/GSYİH 3,5; faiz/toplam harcama 14,5 (Bakanlık açıklaması 17 Şub 2026)"
+ },
+ "kdv_hane_hesap_milyon_tl_alt_ust": [
+  1194218.7250663259,
+  2574415.3672854546
+ ],
+ "kdv_gercek_dahilde_ithalde_milyon_tl": 3280136.39628957,
+ "hane_tuketimi_milyon_tl": 21122404.28466,
+ "hane_tuketimi_gsyih": 33.51650378317723,
+ "gelir_kalemleri_2025_milyon_tl": {
+  "kdv_dahilde": 1555939.9873221,
+  "otv_petrol": 522203.10720812,
+  "otv_motorlu": 787872.0353150701,
+  "otv_alkol": 145353.65325663,
+  "otv_tutun": 428695.95313204004,
+  "otv_kola": 17677.83746495,
+  "otv_dayanikli": 122513.54371778999,
+  "otv_toplam": 2024315.28708048,
+  "bsmv": 551756.5705126099,
+  "sans": 55547.99181098,
+  "oiv": 47053.46304063,
+  "dijital": 33665.33008872,
+  "konaklama": 16130.72254187,
+  "dahilde_diger": -0.02690437,
+  "gumruk": 317898.88306819997,
+  "kdv_ithalde": 1724196.4089674698,
+  "dis_ticaret_diger": 5744.38381274,
+  "dahilde_toplam": 4284409.32549302,
+  "dis_ticaret_toplam": 2047839.67584841
+ },
+ "otv_grup_eslemesi": {
+  "Alkollü içecekler, tütün ve tütün ürünleri": 574049.60638867,
+  "Gıda ve alkolsüz içecekler": 17677.83746495,
+  "Ulaştırma": 1310075.14252319,
+  "Mobilya, ev aletleri ve ev bakım hizmetleri": 122513.54371778999,
+  "Bilgi ve iletişim": 47053.46304063,
+  "Sigorta ve finansal hizmetler": 551756.5705126099,
+  "Eğlence, spor ve kültür": 55547.99181098,
+  "Lokantalar ve konaklama hizmetleri": 16130.72254187
+ },
+ "betik": "scripts/t5_tur1.py"
+}

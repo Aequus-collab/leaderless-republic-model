@@ -1,0 +1,49 @@
+tarife,ta_yumusatma,ta_fon,fon_gsyih,fon_tl_milyon,fon_kisi_basi_tl_420651,fon_kisi_basi_tl_1milyon,gv_kayip_gsyih,kayip_bandi,tasarruf_bandi,tam_kalkis_yili,2050_kalan_gsyih,kalan,kredi_maliyeti_2026,kredi_maliyeti_2035
+T1_yumusak,0.25,0.1,0.068,43059,102363,43059,0.469,alt,alt,kalkmaz,1.119,6 petrol + dayanıklı + kola ÖTV 0.8; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.319,0.047,0.061
+T1_yumusak,0.25,0.1,0.068,43059,102363,43059,0.469,alt,ust,2032,0.0,yok,0.047,0.061
+T1_yumusak,0.25,0.1,0.068,43059,102363,43059,0.892,ust,alt,kalkmaz,4.739,4 faiz vergisi 1.426; 4b GV tarifesi 0.892; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T1_yumusak,0.25,0.1,0.068,43059,102363,43059,0.892,ust,ust,kalkmaz,2.696,4b GV tarifesi 0.276; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T1_yumusak,0.25,0.2,0.137,86118,204726,86118,0.469,alt,alt,kalkmaz,1.187,6 petrol + dayanıklı + kola ÖTV 0.869; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.319,0.047,0.061
+T1_yumusak,0.25,0.2,0.137,86118,204726,86118,0.469,alt,ust,2032,0.0,yok,0.047,0.061
+T1_yumusak,0.25,0.2,0.137,86118,204726,86118,0.892,ust,alt,kalkmaz,4.807,4 faiz vergisi 1.494; 4b GV tarifesi 0.892; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T1_yumusak,0.25,0.2,0.137,86118,204726,86118,0.892,ust,ust,kalkmaz,2.765,4b GV tarifesi 0.344; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T1_yumusak,0.5,0.1,0.046,28706,68242,28706,0.469,alt,alt,kalkmaz,1.324,6 petrol + dayanıklı + kola ÖTV 0.777; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.547,0.047,0.061
+T1_yumusak,0.5,0.1,0.046,28706,68242,28706,0.469,alt,ust,2032,0.0,yok,0.047,0.061
+T1_yumusak,0.5,0.1,0.046,28706,68242,28706,0.892,ust,alt,kalkmaz,4.944,4 faiz vergisi 1.403; 4b GV tarifesi 0.892; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T1_yumusak,0.5,0.1,0.046,28706,68242,28706,0.892,ust,ust,kalkmaz,2.901,4b GV tarifesi 0.253; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T1_yumusak,0.5,0.2,0.091,57412,136484,57412,0.469,alt,alt,kalkmaz,1.37,6 petrol + dayanıklı + kola ÖTV 0.823; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.547,0.047,0.061
+T1_yumusak,0.5,0.2,0.091,57412,136484,57412,0.469,alt,ust,2032,0.0,yok,0.047,0.061
+T1_yumusak,0.5,0.2,0.091,57412,136484,57412,0.892,ust,alt,kalkmaz,4.989,4 faiz vergisi 1.449; 4b GV tarifesi 0.892; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T1_yumusak,0.5,0.2,0.091,57412,136484,57412,0.892,ust,ust,kalkmaz,2.947,4b GV tarifesi 0.298; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T2_orta,0.25,0.1,0.068,43059,102363,43059,0.774,alt,alt,kalkmaz,1.424,6 petrol + dayanıklı + kola ÖTV 1.105; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.319,0.047,0.061
+T2_orta,0.25,0.1,0.068,43059,102363,43059,0.774,alt,ust,2032,0.0,yok,0.047,0.061
+T2_orta,0.25,0.1,0.068,43059,102363,43059,1.473,ust,alt,kalkmaz,5.32,4 faiz vergisi 1.426; 4b GV tarifesi 1.473; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T2_orta,0.25,0.1,0.068,43059,102363,43059,1.473,ust,ust,kalkmaz,3.277,4b GV tarifesi 0.857; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T2_orta,0.25,0.2,0.137,86118,204726,86118,0.774,alt,alt,kalkmaz,1.492,5 kalan taşıt ÖTV 0.018; 6 petrol + dayanıklı + kola ÖTV 1.156; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.319,0.047,0.061
+T2_orta,0.25,0.2,0.137,86118,204726,86118,0.774,alt,ust,2032,0.0,yok,0.047,0.061
+T2_orta,0.25,0.2,0.137,86118,204726,86118,1.473,ust,alt,kalkmaz,5.388,4 faiz vergisi 1.494; 4b GV tarifesi 1.473; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T2_orta,0.25,0.2,0.137,86118,204726,86118,1.473,ust,ust,kalkmaz,3.346,4b GV tarifesi 0.925; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T2_orta,0.5,0.1,0.046,28706,68242,28706,0.774,alt,alt,kalkmaz,1.629,6 petrol + dayanıklı + kola ÖTV 1.082; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.547,0.047,0.061
+T2_orta,0.5,0.1,0.046,28706,68242,28706,0.774,alt,ust,2033,0.0,yok,0.047,0.061
+T2_orta,0.5,0.1,0.046,28706,68242,28706,1.473,ust,alt,kalkmaz,5.525,4 faiz vergisi 1.403; 4b GV tarifesi 1.473; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T2_orta,0.5,0.1,0.046,28706,68242,28706,1.473,ust,ust,kalkmaz,3.482,4b GV tarifesi 0.834; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T2_orta,0.5,0.2,0.091,57412,136484,57412,0.774,alt,alt,kalkmaz,1.675,6 petrol + dayanıklı + kola ÖTV 1.128; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.547,0.047,0.061
+T2_orta,0.5,0.2,0.091,57412,136484,57412,0.774,alt,ust,2033,0.0,yok,0.047,0.061
+T2_orta,0.5,0.2,0.091,57412,136484,57412,1.473,ust,alt,kalkmaz,5.57,4 faiz vergisi 1.449; 4b GV tarifesi 1.473; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T2_orta,0.5,0.2,0.091,57412,136484,57412,1.473,ust,ust,kalkmaz,3.528,4b GV tarifesi 0.879; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T3_dik,0.25,0.1,0.068,43059,102363,43059,0.749,alt,alt,kalkmaz,1.399,6 petrol + dayanıklı + kola ÖTV 1.08; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.319,0.047,0.061
+T3_dik,0.25,0.1,0.068,43059,102363,43059,0.749,alt,ust,2032,0.0,yok,0.047,0.061
+T3_dik,0.25,0.1,0.068,43059,102363,43059,1.425,ust,alt,kalkmaz,5.272,4 faiz vergisi 1.426; 4b GV tarifesi 1.425; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T3_dik,0.25,0.1,0.068,43059,102363,43059,1.425,ust,ust,kalkmaz,3.229,4b GV tarifesi 0.809; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T3_dik,0.25,0.2,0.137,86118,204726,86118,0.749,alt,alt,kalkmaz,1.467,6 petrol + dayanıklı + kola ÖTV 1.149; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.319,0.047,0.061
+T3_dik,0.25,0.2,0.137,86118,204726,86118,0.749,alt,ust,2032,0.0,yok,0.047,0.061
+T3_dik,0.25,0.2,0.137,86118,204726,86118,1.425,ust,alt,kalkmaz,5.34,4 faiz vergisi 1.494; 4b GV tarifesi 1.425; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T3_dik,0.25,0.2,0.137,86118,204726,86118,1.425,ust,ust,kalkmaz,3.298,4b GV tarifesi 0.877; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.41,0.141,0.183
+T3_dik,0.5,0.1,0.046,28706,68242,28706,0.749,alt,alt,kalkmaz,1.604,6 petrol + dayanıklı + kola ÖTV 1.057; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.547,0.047,0.061
+T3_dik,0.5,0.1,0.046,28706,68242,28706,0.749,alt,ust,2033,0.0,yok,0.047,0.061
+T3_dik,0.5,0.1,0.046,28706,68242,28706,1.425,ust,alt,kalkmaz,5.477,4 faiz vergisi 1.403; 4b GV tarifesi 1.425; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T3_dik,0.5,0.1,0.046,28706,68242,28706,1.425,ust,ust,kalkmaz,3.434,4b GV tarifesi 0.786; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T3_dik,0.5,0.2,0.091,57412,136484,57412,0.749,alt,alt,kalkmaz,1.65,6 petrol + dayanıklı + kola ÖTV 1.103; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.547,0.047,0.061
+T3_dik,0.5,0.2,0.091,57412,136484,57412,0.749,alt,ust,2033,0.0,yok,0.047,0.061
+T3_dik,0.5,0.2,0.091,57412,136484,57412,1.425,ust,alt,kalkmaz,5.522,4 faiz vergisi 1.449; 4b GV tarifesi 1.425; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183
+T3_dik,0.5,0.2,0.091,57412,136484,57412,1.425,ust,ust,kalkmaz,3.48,4b GV tarifesi 0.831; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol yumuşatma + KDV-on-ÖTV 0.638,0.141,0.183

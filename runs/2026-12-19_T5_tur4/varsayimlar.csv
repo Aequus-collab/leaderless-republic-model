@@ -1,0 +1,20 @@
+ad,deger,etiket,kaynak
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,tahmin,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv"
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",varsayım,IMF ufku 2031'de bitiyor
+büyüme kötümser,"baz eksi 1,5 puan",varsayım,
+büyüme iyimser,"baz artı 1,0 puan",varsayım,
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,tahmin,IMF WEO; deflatör eşitliği varsayım
+enflasyon baz,2035'te yüzde 3'e doğrusal,varsayım,doktrin bandı yüzde 2-4 ortası
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,varsayım,
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,varsayım,
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,varsayım,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 gerçekleşme (resmi) sabit tutuldu
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 (resmi)
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",varsayım,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan"
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),varsayım,
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",varsayım,doktrin Yıl 7 (XLS 3. sayfa)
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,varsayım,arazi değeri N/A
+karar bekleyenin ayrımı,"tarım aday; çevre ve ulaştırma bakımı çekirdek; ulaştırma yatırımı ve Ar-Ge aralık (0-100); iletişim, çok amaçlı geliştirme, aydınlatma bekliyor","varsayım (öneri, D35 eki)",fonksiyonel alt kırılımda bakım-yatırım ve hibe-ödül ayrımı yok
+arazi vergisi katkısı,0.1792 % GSYİH (tur 2: emlak vergisi oranları üç katı),resmi türetilmiş + varsayım (tahsil oranı sabit),runs/2026-12-19_T5_tur2/ozet.json
+personel kesintisi kaynak durumu,yüzde 10-25 hâlâ kaynaksız varsayım. Bulunan: Estonya hükümeti e-devletin yılda GSYİH'nın yaklaşık %2'si tasarruf sağladığını beyan ediyor (bağımsız doğrulama yok); Danimarka Sayıştayı Digital Post'un yıllık 1 milyar DKK tasarruf hedefine tam ulaşılmasını zor buldu; Türkiye e-Devlet için 15 yılda 587 milyon USD kağıt tasarrufu bakan beyanı. Personel gideri yüzdesi veren bağımsız çalışma bulunamadı (3 arama),varsayım,"centreforpublicimpact.org, uk.rigsrevisionen.dk/Media/7/1/9-2015.pdf, tgrthaber.com (2026-12-19)"
+(a)+(c) kayıp,(a) KDV kısmı (alt: HBA tabanlı alt; üst: tahsilata ölçekli üst) + ÖTV + ÖİV,resmi türetilmiş + varsayım,"T5 tur 1 inputs.json, HMB 2025"

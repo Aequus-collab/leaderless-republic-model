@@ -1,0 +1,11 @@
+sutun,aciklama,birim,kaynak,ham_dosya,not
+yil,Anket yili,,,,2020-2021 kaynakta yok
+yil_dipnot,Kaynak dipnotu: (1) 2007'den itibaren yeni nufus projeksiyonu; (2) 2014'ten itibaren yeni orneklem; (3) ECOICOP; (4) COICOP 2018; (*) Kent/Kir tablolarinda 2007: yeni nufus projeksiyonu,,TUIK,,2022 iki kez var: (3) ECOICOP ve (4) COICOP 2018
+siniflama,Harcama siniflamasi,,TUIK,,2019 ile 2022 arasi kalem duzeyinde birebir karsilastirilamaz
+kapsam,"Turkiye, Kent ya da Kir (Kent/Kir yalniz 2002-2013)",,,,
+tablo,"kalem_payi_dilim_icinde: o gelir diliminin tuketiminde kalemin payi (dilim icinde toplam 100). dilim_payi_kalem_icinde: kalem harcamasinin dilimlere dagilimi (kalem icinde toplam 100). gelir_dagilimi_dilim: 6.4.1 gelir dagilimi gostergeleri (1994, 2002-2005). toplam_tuketim_tl_ay: Turkiye toplam hanehalki tuketim harcamasi, aylik, cari TL",,TUIK Hanehalki Butce Arastirmasi / Hanehalki Tuketim Harcamasi,,
+kalem,Harcama turu (Turkce adi) ya da gosterge adi,,,,
+dilim,"Gelire gore sirali %20'lik dilim: 1 en dusuk, 5 en yuksek; toplam",,,,
+deger,Deger,birim sutununda,,,"1994 tutarlari eski TL (000 000 TL), 2002-2005 tutarlari kaynak birimiyle; para kuralina gore USD donusumu burada yapilmadi"
+birim,Degerin birimi,,,,
+ham_dosya,data/raw/tuik_20261218/ altindaki ham dosya,,,,

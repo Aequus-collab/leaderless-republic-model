@@ -1,0 +1,27 @@
+{
+ "ayrim_gsyih": {
+  "cekirdek": 0.189,
+  "aday": 0.693,
+  "aday_aralik": 1.187,
+  "bekliyor": 0.389
+ },
+ "cekirdek_pay": 0.7088,
+ "verimlilik_alt_ust": [
+  0.537,
+  1.393
+ ],
+ "kesinti_adayi_alt_ust": [
+  2.818,
+  4.004
+ ],
+ "arazi": 0.1792,
+ "kayip_ac_alt_ust": [
+  3.722,
+  5.256
+ ],
+ "a_kdv_alt_ust": [
+  0.436,
+  1.969
+ ],
+ "otv_oiv": 3.287
+}

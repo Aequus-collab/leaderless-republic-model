@@ -1,0 +1,28 @@
+ad,deger,tur,kaynak,etiket
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv",tahmin
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",,IMF ufku 2031'de bitiyor,varsayım
+büyüme kötümser,"baz eksi 1,5 puan",,,varsayım
+büyüme iyimser,"baz artı 1,0 puan",,,varsayım
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,,IMF WEO; deflatör eşitliği varsayım,tahmin
+enflasyon baz,2035'te yüzde 3'e doğrusal,,doktrin bandı yüzde 2-4 ortası,varsayım
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,,,varsayım
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,,,varsayım
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı,varsayım
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",,HMB 2025 gerçekleşme (resmi) sabit tutuldu,varsayım
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",,HMB 2025 (resmi),varsayım
+stok-akış ayarı (sfa),"0; duyarlılık -0,5 / +0,5 puan her yıl (yalnız baz)",,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan",varsayım
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),,,varsayım
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",,doktrin Yıl 7 (XLS 3. sayfa),varsayım
+ikame (rant ve arazi vergisi),ikamesiz yol hesaplandı; tam ikamede yol temel ile aynıdır; gereken ikame % GSYİH olarak verildi,,arazi değeri N/A,varsayım
+fon,"reel getiri 3, giriş 0,5 GSYİH %, 10. yıl -20 şok","varsayım (giriş, şok); 3 kaynaklı",T3T8 tur 1,
+ciro tabanı,"satış/GSYİH 175.5, davranışsız",tahmin,T5 tur 7,
+TUR 9 GEÇERLİ DEĞERLER (yukarıdaki satırlar tur 1-8 mirasıdır; tur 9 için geçersiz),,9,runs/KAYNAK_DENETIMI_20261219.md,not
+büyüme,"IMF 2025 Article IV baz 4,2/4,1/4,0/4,0/4,0, 2031-2034 3,5, sonra 3,5 sabit; politika 1,0/4,6/5,8/5,7",9,IMF CR 26/43 Ek VII Şekil 3 ve Metin Tablo 3,kaynaklı
+enflasyon,"IMF baz deflatör 22,2/19,5/17,7/14,7/13,7, sonra 13,1; politika TÜFE 16/9/5/5, sonra 5",9,IMF CR 26/43; TCMB uzun vadeli hedef 5,kaynaklı
+reel borç maliyeti r,"1,8 (IMF DSA reel faiz + göreli enflasyon katkısı) ya da 2,9 (Türkiye 2006-2015 medyanı)",9,IMF DSA 2031-2034; m1_panel_TUR.csv,kaynaklı
+döviz kur terimi,0 (faizle çift sayımı önlemek için),9,yöntem düzeltmesi,yöntem
+tasarruf bandı,"yalnız alt (üst bant kaynaksız kalemler içeriyor); bina, temsil, personel 0",9,D48,kaynaksız çıkarıldı
+fon,"reel getiri 3, şok -14,11 (NBIM 2022), giriş banka satışı 0,59/7 yılda",9,Norveç kuralı; NBIM 2025 yıllık raporu,kaynaklı/dolaylı
+aile paketi,"1,85 GSYİH, 7 yılda (varyant 0: ..._tur9_aile0)",9,OECD PF1.1 farkı,dolaylı
+faizsiz kredi stoku ve bırakma fonu,0,9,kaynak yok,kaynaksız çıkarıldı
+ciro oranı,"2,5 / 3,0 / 3,5 / 4,0 / 4,5 / 5,0",9,model aracı,ızgara

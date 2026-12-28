@@ -1,0 +1,5 @@
+degismez,durum,not
+Faiz gideri <= giderin %5'i,koşullu hesaplandı,results.csv faiz_gider_5_kosullu
+En alt %10 hane kaybetmiyor,değerlendirilemedi,veri %20'lik dilimde; arazi vergisi ve kesintilerin hane etkisi yok; dagilim_ac.csv yalnız indirimin payı
+"Bütçe payları <= %100, varlık fonu, yerel-merkez finansmanı",modellenmedi,emlak vergisi yerel gelir: merkeze aktarım kuralı gerekir
+Enflasyon %2-4,"girdi, sonuç değil",t5_tur1 ile aynı

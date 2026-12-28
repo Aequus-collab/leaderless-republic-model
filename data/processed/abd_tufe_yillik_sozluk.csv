@@ -1,0 +1,5 @@
+sutun,aciklama,birim,kaynak,ham_dosya,not
+yil,Takvim yili,,,,
+abd_tufe_yillik_ort,"ABD CPI-U, tum kalemler, ABD sehir ortalamasi, mevsimsellikten arindirilmamis (BLS CUUR0000SA0 = FRED CPIAUCNS); mevcut aylarin basit ortalamasi","endeks, 1982-84=100","BLS (FRED aynasi), elle indirildi 2026-12-18",data/raw/kur_tufe_20261218/fred_CPIAUCNS_abd_tufe_aylik_1913_2026_20261218.csv,"BLS dosyasiyla 130 ortusen ayda en buyuk fark 0.0. Yillik ortalama burada hesaplandi, BLS'nin yayimladigi yillik ortalama degil"
+ay_sayisi,Ortalamaya giren ay sayisi,ay,,,12'den azsa ortalama eksik aylarla hesaplanmistir
+eksik_aylar,Eksik ay numaralari,,,,2025 Ekim kaynakta bos (BLS yayimlamadi); 2026 Aralik henuz yok

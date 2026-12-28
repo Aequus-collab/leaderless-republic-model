@@ -1,0 +1,9 @@
+kayip_bandi,degisken,tasarruf_bandi,toplam_kayip_gsyih,tasarruf_tavan_gsyih,tam_kalkis_yili,2050_kalan_vergi_gsyih,kalan_bloklar
+alt,hepsi_kalkar,alt,4.738,3.534,kalkmaz,1.204,6 petrol + dayanıklı + kola ÖTV 0.202; 7 tütün + alkol ÖTV 1.002
+alt,hepsi_kalkar,ust,4.738,5.576,2032,0.0,yok
+alt,tutun_alkol_kalir,alt,3.736,3.534,kalkmaz,0.202,6 petrol + dayanıklı + kola ÖTV 0.202
+alt,tutun_alkol_kalir,ust,3.736,5.576,2030,0.0,yok
+ust,hepsi_kalkar,alt,7.813,3.534,kalkmaz,4.279,4 faiz vergisi 1.174; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261; 7 tütün + alkol ÖTV 1.093
+ust,hepsi_kalkar,ust,7.813,5.576,kalkmaz,2.236,6 petrol + dayanıklı + kola ÖTV 1.143; 7 tütün + alkol ÖTV 1.093
+ust,tutun_alkol_kalir,alt,6.72,3.534,kalkmaz,3.186,4 faiz vergisi 1.174; 5 kalan taşıt ÖTV 0.75; 6 petrol + dayanıklı + kola ÖTV 1.261
+ust,tutun_alkol_kalir,ust,6.72,5.576,kalkmaz,1.143,6 petrol + dayanıklı + kola ÖTV 1.143

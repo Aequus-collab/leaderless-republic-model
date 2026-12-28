@@ -1,0 +1,11 @@
+ad,deger,etiket,kaynak
+gsyih_cari_2025_milyon_tl,63020905.8239,resmi,"Dünya Bankası WDI, m1_panel_TUR.csv"
+emlak_vergisi_2025_milyon_tl,56459.71294777,resmi,"OECD Revenue Statistics L_1453, genel yönetim"
+tapu_harci_2025_milyon_tl,174481.89343691,resmi,OECD Revenue Statistics L_4882
+oran_min,0.001,resmi,1319 md. 8 ve 18: mesken ve arazi binde 1
+oran_max,0.006,resmi,"1319 md. 18 arsa binde 3, büyükşehir yüzde 100 artırımlı"
+tapu_harci_orani_toplam,0.04,resmi,"492 (4) sayılı tarife 20/a, 2012/3735 BKK: devreden ve devralan için ayrı ayrı binde 20"
+tahsil_orani,1.0,varsayım,tahakkuk verisi yok; 1 alınması tabanı aşağı çeker (alt sınır yönünde)
+acik_a_alt_gsyih,0.51,resmi türetilmiş,runs/2026-12-19_T5_tur1
+acik_a_ust_gsyih,2.04,resmi türetilmiş,runs/2026-12-19_T5_tur1
+acik_b_gsyih,10.05,resmi türetilmiş,runs/2026-12-19_T5_tur1

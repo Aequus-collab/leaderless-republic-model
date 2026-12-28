@@ -1,0 +1,17 @@
+fkod,ad,milyon_tl_2025,gsyih_yuzde,sinif,not
+4.2.1,Tarım Hizmetleri,436838.2,0.693,aday,tarım destekleri; gıda güvencesi hane düzeyinde alan 1'de
+5.0.0,V-ÇEVRE KORUMA HİZMETLERİ,28567.6,0.045,cekirdek,"çevre (su, atık, hava): alan 1 ve 6"
+4.5.2,Karayolu Sistemi İşletme İşleri ve Hizmetleri,87090.2,0.138,cekirdek,karayolu işletme (bakım)
+4.5.4,Suyolu Taşımacılığı İşletme İşleri ve Hizmetleri,3333.1,0.005,cekirdek,suyolu işletme (bakım)
+4.5.1,Karayolu İnşaat İşleri ve Hizmetleri,346967.6,0.551,aday_aralik,"karayolu inşaat: yeni yatırım Altın Kural, kullanıcı ücreti ya da KÖİ ile; bütçe dışına çıkan pay 0-100 (N/A)"
+4.5.3,Suyolu Taşımacılığı Tesisleri İnşaat İşleri ve Hizmetleri,6850.4,0.011,aday_aralik,suyolu inşaat: aynı
+4.5.6,Havayolu Taşımacılığı Tesisleri İnşaat ve İşletme İşleri ve Hizmetleri,1460.4,0.002,aday_aralik,havayolu tesis inşaat ve işletme: aynı
+4.5.5,Demiryolu İnşaatı ve İşletme İşleri ve Hizmetleri,284021.1,0.451,aday_aralik,demiryolu inşaat ve işletme birlikte; bakım ve yatırım ayrımı yok (N/A)
+4.5.9,Sınıflandırmaya Girmeyen Ulaştırma Hizmetleri,11.0,0.0,cekirdek,sınıflandırılmayan ulaştırma
+1.4.0,Temel Araştırma Hizmetleri,46559.2,0.074,aday_aralik,temel araştırma: ödüllü meydan okuma çekirdeği ile doğrudan hibe ayrımı yok (N/A)
+1.8.0,Genel Kamu Hizmetlerine İlişkin Araştırma ve Geliştirme Hizmetleri,31613.4,0.05,aday_aralik,genel kamu Ar-Ge: aynı
+4.8.0,Ekonomik Faaliyetlere İlişkin Araştırma ve Geliştirme Hizmetleri,15000.3,0.024,aday_aralik,ekonomik Ar-Ge: aynı
+9.8.0,Eğitime İlişkin Araştırma ve Geliştirme Hizmetleri,15336.4,0.024,aday_aralik,eğitim Ar-Ge: aynı
+4.6.0,İletişim Hizmetleri,13160.7,0.021,bekliyor,iletişim (ayrımda yok)
+4.7.0,Diğer Endüstriler,201406.2,0.32,bekliyor,"diğer endüstriler, çok amaçlı geliştirme (su ve baraj payı N/A)"
+6.4.0,Sokak ve Caddelerin Aydınlatılması Hizmetleri,30379.1,0.048,bekliyor,sokak aydınlatma

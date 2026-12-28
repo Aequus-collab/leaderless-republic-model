@@ -1,0 +1,1297 @@
+senaryo,kayip_bandi,kural,yil,blok,blok_tam_gsyih,kaldirilan_gsyih
+imf_baz_r_imf,alt,sabit_3.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_3.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_3.0,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_3.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_3.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_3.0,2032,kalan taşıt ÖTV,1.1247,0.5973
+imf_baz_r_imf,alt,sabit_3.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,sabit_3.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,sabit_3.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_3.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_3.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_3.0,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_3.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_3.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_3.0,2040,kalan taşıt ÖTV,1.1247,0.5973
+imf_baz_r_imf,alt,sabit_3.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,sabit_3.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,sabit_3.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_3.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_3.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_3.0,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_3.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_3.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_3.0,2050,kalan taşıt ÖTV,1.1247,0.5973
+imf_baz_r_imf,alt,sabit_3.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,sabit_3.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,sabit_3.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_3.5,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_3.5,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_3.5,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_3.5,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_3.5,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_3.5,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_3.5,2032,petrol dayanıklı kola ÖTV,1.1782,0.35
+imf_baz_r_imf,alt,sabit_3.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,sabit_3.5,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_3.5,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_3.5,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_3.5,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_3.5,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_3.5,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_3.5,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_3.5,2040,petrol dayanıklı kola ÖTV,1.1782,0.35
+imf_baz_r_imf,alt,sabit_3.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,sabit_3.5,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_3.5,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_3.5,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_3.5,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_3.5,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_3.5,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_3.5,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_3.5,2050,petrol dayanıklı kola ÖTV,1.1782,0.35
+imf_baz_r_imf,alt,sabit_3.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,sabit_3.5,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_4.0,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_4.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_4.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_4.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,sabit_4.0,2032,tütün alkol ÖTV,0.6377,0.1467
+imf_baz_r_imf,alt,sabit_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_4.0,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_4.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_4.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,sabit_4.0,2040,tütün alkol ÖTV,0.6377,0.1467
+imf_baz_r_imf,alt,sabit_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_4.0,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_4.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_4.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,sabit_4.0,2050,tütün alkol ÖTV,0.6377,0.1467
+imf_baz_r_imf,alt,sabit_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,sabit_4.5,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.5,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_4.5,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_4.5,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_4.5,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_4.5,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_4.5,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,sabit_4.5,2032,tütün alkol ÖTV,0.6377,0.6377
+imf_baz_r_imf,alt,sabit_4.5,2032,iletişim kotası,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.5,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.5,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_4.5,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_4.5,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_4.5,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_4.5,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_4.5,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,sabit_4.5,2040,tütün alkol ÖTV,0.6377,0.6377
+imf_baz_r_imf,alt,sabit_4.5,2040,iletişim kotası,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.5,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,sabit_4.5,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,sabit_4.5,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,sabit_4.5,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,sabit_4.5,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,sabit_4.5,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,sabit_4.5,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,sabit_4.5,2050,tütün alkol ÖTV,0.6377,0.6377
+imf_baz_r_imf,alt,sabit_4.5,2050,iletişim kotası,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,kalan taşıt ÖTV,1.1247,0.7798
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,kalan taşıt ÖTV,1.1247,0.7798
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,kalan taşıt ÖTV,1.1247,0.7798
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,kalan taşıt ÖTV,1.1247,0.7798
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,kalan taşıt ÖTV,1.1247,0.7798
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,kalan taşıt ÖTV,1.1247,0.7798
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_2.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,1.1396
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,1.1396
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,1.1396
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.2933
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.2933
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,temel KDV,0.516,0.516
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.2933
+imf_baz_r_imf,alt,dinamik_bas_3.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_3.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_3.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_3.0,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_3.0,2032,faiz vergisi,1.915,1.3285
+imf_baz_r_imf,ust,sabit_3.0,2032,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,sabit_3.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,sabit_3.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_3.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_3.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_3.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_3.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_3.0,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_3.0,2040,faiz vergisi,1.915,1.3285
+imf_baz_r_imf,ust,sabit_3.0,2040,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,sabit_3.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,sabit_3.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_3.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_3.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_3.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_3.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_3.0,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_3.0,2050,faiz vergisi,1.915,1.3285
+imf_baz_r_imf,ust,sabit_3.0,2050,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,sabit_3.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,sabit_3.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_3.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_3.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_3.5,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_3.5,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_3.5,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_3.5,2032,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_3.5,2032,GV tarife,0.6704,0.2909
+imf_baz_r_imf,ust,sabit_3.5,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,sabit_3.5,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_3.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_3.5,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_3.5,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_3.5,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_3.5,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_3.5,2040,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_3.5,2040,GV tarife,0.6704,0.2909
+imf_baz_r_imf,ust,sabit_3.5,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,sabit_3.5,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_3.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_3.5,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_3.5,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_3.5,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_3.5,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_3.5,2050,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_3.5,2050,GV tarife,0.6704,0.2909
+imf_baz_r_imf,ust,sabit_3.5,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,sabit_3.5,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_3.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_3.5,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.0,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_4.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_4.0,2032,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,sabit_4.0,2032,kalan taşıt ÖTV,0.75,0.5954
+imf_baz_r_imf,ust,sabit_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.0,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_4.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_4.0,2040,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,sabit_4.0,2040,kalan taşıt ÖTV,0.75,0.5954
+imf_baz_r_imf,ust,sabit_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.0,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_4.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_4.0,2050,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,sabit_4.0,2050,kalan taşıt ÖTV,0.75,0.5954
+imf_baz_r_imf,ust,sabit_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,sabit_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_4.5,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_4.5,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.5,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_4.5,2032,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_4.5,2032,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,sabit_4.5,2032,kalan taşıt ÖTV,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.5,2032,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_baz_r_imf,ust,sabit_4.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_4.5,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_4.5,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_4.5,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.5,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_4.5,2040,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_4.5,2040,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,sabit_4.5,2040,kalan taşıt ÖTV,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.5,2040,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_baz_r_imf,ust,sabit_4.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_4.5,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,sabit_4.5,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,sabit_4.5,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.5,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,sabit_4.5,2050,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,sabit_4.5,2050,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,sabit_4.5,2050,kalan taşıt ÖTV,0.75,0.75
+imf_baz_r_imf,ust,sabit_4.5,2050,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_baz_r_imf,ust,sabit_4.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,sabit_4.5,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,faiz vergisi,1.915,1.511
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,faiz vergisi,1.915,1.511
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,faiz vergisi,1.915,1.511
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,faiz vergisi,1.915,1.511
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,faiz vergisi,1.915,1.511
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,faiz vergisi,1.915,1.511
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,GV tarife,0.6704,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_2.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,kalan taşıt ÖTV,0.75,0.4102
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,kalan taşıt ÖTV,0.75,0.4102
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,kalan taşıt ÖTV,0.75,0.4102
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,kalan taşıt ÖTV,0.75,0.742
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,kalan taşıt ÖTV,0.75,0.742
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,temel KDV,0.843,0.843
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,GV tarife,0.6704,0.6704
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,kalan taşıt ÖTV,0.75,0.742
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_imf,ust,dinamik_bas_3.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,kalan taşıt ÖTV,1.1247,0.4998
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,kalan taşıt ÖTV,1.1247,0.4998
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,kalan taşıt ÖTV,1.1247,0.4998
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,sabit_3.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,petrol dayanıklı kola ÖTV,1.1782,0.35
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,sabit_3.5,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,petrol dayanıklı kola ÖTV,1.1782,0.35
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,sabit_3.5,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,petrol dayanıklı kola ÖTV,1.1782,0.35
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,sabit_3.5,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,tütün alkol ÖTV,0.6377,0.1467
+imf_baz_r_tarihsel,alt,sabit_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,tütün alkol ÖTV,0.6377,0.1467
+imf_baz_r_tarihsel,alt,sabit_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,tütün alkol ÖTV,0.6377,0.1467
+imf_baz_r_tarihsel,alt,sabit_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,tütün alkol ÖTV,0.6377,0.6377
+imf_baz_r_tarihsel,alt,sabit_4.5,2032,iletişim kotası,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,tütün alkol ÖTV,0.6377,0.6377
+imf_baz_r_tarihsel,alt,sabit_4.5,2040,iletişim kotası,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,tütün alkol ÖTV,0.6377,0.6377
+imf_baz_r_tarihsel,alt,sabit_4.5,2050,iletişim kotası,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.1315
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.1315
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.1315
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.1315
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.1315
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.1315
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_2.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.7714
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.7714
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.7714
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0173
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0173
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,temel KDV,0.516,0.516
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,faiz vergisi,0.694,0.694
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,GV tarife,0.7389,0.7389
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0173
+imf_baz_r_tarihsel,alt,dinamik_bas_3.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,faiz vergisi,1.915,1.231
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,GV tarife,0.6704,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,faiz vergisi,1.915,1.231
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,GV tarife,0.6704,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,faiz vergisi,1.915,1.231
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,GV tarife,0.6704,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_3.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,GV tarife,0.6704,0.2909
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,GV tarife,0.6704,0.2909
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,GV tarife,0.6704,0.2909
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_3.5,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,kalan taşıt ÖTV,0.75,0.5954
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,kalan taşıt ÖTV,0.75,0.5954
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,kalan taşıt ÖTV,0.75,0.5954
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,kalan taşıt ÖTV,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_4.5,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,kalan taşıt ÖTV,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_4.5,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,kalan taşıt ÖTV,0.75,0.75
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,sabit_4.5,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,GV tarife,0.6704,0.0725
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,GV tarife,0.6704,0.0725
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,GV tarife,0.6704,0.0725
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,GV tarife,0.6704,0.0725
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,GV tarife,0.6704,0.0725
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,GV tarife,0.6704,0.0725
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_2.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,kalan taşıt ÖTV,0.75,0.0419
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,kalan taşıt ÖTV,0.75,0.0419
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,kalan taşıt ÖTV,0.75,0.0419
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,kalan taşıt ÖTV,0.75,0.4661
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,kalan taşıt ÖTV,0.75,0.4661
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,temel KDV,0.843,0.843
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,faiz vergisi,1.915,1.915
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,GV tarife,0.6704,0.6704
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,kalan taşıt ÖTV,0.75,0.4661
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_baz_r_tarihsel,ust,dinamik_bas_3.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_3.0,2032,ÖİV,0.075,0.0
+imf_politika,alt,sabit_3.0,2032,taşıt ÖTV yumuşatma,0.3753,0.0
+imf_politika,alt,sabit_3.0,2032,temel KDV,0.516,0.0
+imf_politika,alt,sabit_3.0,2032,faiz vergisi,0.694,0.0
+imf_politika,alt,sabit_3.0,2032,GV tarife,0.7389,0.0
+imf_politika,alt,sabit_3.0,2032,kalan taşıt ÖTV,1.1247,0.0
+imf_politika,alt,sabit_3.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_politika,alt,sabit_3.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,sabit_3.0,2032,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_3.0,2040,ÖİV,0.075,0.075
+imf_politika,alt,sabit_3.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_3.0,2040,temel KDV,0.516,0.516
+imf_politika,alt,sabit_3.0,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_3.0,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_3.0,2040,kalan taşıt ÖTV,1.1247,0.4998
+imf_politika,alt,sabit_3.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_politika,alt,sabit_3.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,sabit_3.0,2040,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_3.0,2050,ÖİV,0.075,0.075
+imf_politika,alt,sabit_3.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_3.0,2050,temel KDV,0.516,0.516
+imf_politika,alt,sabit_3.0,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_3.0,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_3.0,2050,kalan taşıt ÖTV,1.1247,0.4998
+imf_politika,alt,sabit_3.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_politika,alt,sabit_3.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,sabit_3.0,2050,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_3.5,2032,ÖİV,0.075,0.075
+imf_politika,alt,sabit_3.5,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_3.5,2032,temel KDV,0.516,0.516
+imf_politika,alt,sabit_3.5,2032,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_3.5,2032,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_3.5,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_3.5,2032,petrol dayanıklı kola ÖTV,1.1782,0.2525
+imf_politika,alt,sabit_3.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,sabit_3.5,2032,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_3.5,2040,ÖİV,0.075,0.075
+imf_politika,alt,sabit_3.5,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_3.5,2040,temel KDV,0.516,0.516
+imf_politika,alt,sabit_3.5,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_3.5,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_3.5,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_3.5,2040,petrol dayanıklı kola ÖTV,1.1782,0.2525
+imf_politika,alt,sabit_3.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,sabit_3.5,2040,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_3.5,2050,ÖİV,0.075,0.075
+imf_politika,alt,sabit_3.5,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_3.5,2050,temel KDV,0.516,0.516
+imf_politika,alt,sabit_3.5,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_3.5,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_3.5,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_3.5,2050,petrol dayanıklı kola ÖTV,1.1782,0.2525
+imf_politika,alt,sabit_3.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,sabit_3.5,2050,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_4.0,2032,ÖİV,0.075,0.075
+imf_politika,alt,sabit_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_4.0,2032,temel KDV,0.516,0.516
+imf_politika,alt,sabit_4.0,2032,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_4.0,2032,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_4.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,sabit_4.0,2032,tütün alkol ÖTV,0.6377,0.0492
+imf_politika,alt,sabit_4.0,2032,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_4.0,2040,ÖİV,0.075,0.075
+imf_politika,alt,sabit_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_4.0,2040,temel KDV,0.516,0.516
+imf_politika,alt,sabit_4.0,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_4.0,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,sabit_4.0,2040,tütün alkol ÖTV,0.6377,0.0492
+imf_politika,alt,sabit_4.0,2040,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_4.0,2050,ÖİV,0.075,0.075
+imf_politika,alt,sabit_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_4.0,2050,temel KDV,0.516,0.516
+imf_politika,alt,sabit_4.0,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_4.0,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,sabit_4.0,2050,tütün alkol ÖTV,0.6377,0.0492
+imf_politika,alt,sabit_4.0,2050,iletişim kotası,0.075,0.0
+imf_politika,alt,sabit_4.5,2032,ÖİV,0.075,0.075
+imf_politika,alt,sabit_4.5,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_4.5,2032,temel KDV,0.516,0.516
+imf_politika,alt,sabit_4.5,2032,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_4.5,2032,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_4.5,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_4.5,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,sabit_4.5,2032,tütün alkol ÖTV,0.6377,0.6377
+imf_politika,alt,sabit_4.5,2032,iletişim kotası,0.075,0.075
+imf_politika,alt,sabit_4.5,2040,ÖİV,0.075,0.075
+imf_politika,alt,sabit_4.5,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_4.5,2040,temel KDV,0.516,0.516
+imf_politika,alt,sabit_4.5,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_4.5,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_4.5,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_4.5,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,sabit_4.5,2040,tütün alkol ÖTV,0.6377,0.6377
+imf_politika,alt,sabit_4.5,2040,iletişim kotası,0.075,0.075
+imf_politika,alt,sabit_4.5,2050,ÖİV,0.075,0.075
+imf_politika,alt,sabit_4.5,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,sabit_4.5,2050,temel KDV,0.516,0.516
+imf_politika,alt,sabit_4.5,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,sabit_4.5,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,sabit_4.5,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,sabit_4.5,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,sabit_4.5,2050,tütün alkol ÖTV,0.6377,0.6377
+imf_politika,alt,sabit_4.5,2050,iletişim kotası,0.075,0.075
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,ÖİV,0.075,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,temel KDV,0.516,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,faiz vergisi,0.694,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,GV tarife,0.7389,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,kalan taşıt ÖTV,1.1247,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.15
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.15
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,ÖİV,0.075,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.3753,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,temel KDV,0.516,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,faiz vergisi,0.694,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,GV tarife,0.7389,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,kalan taşıt ÖTV,1.1247,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.15
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.15
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_2.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.1782,0.9222
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.1782,0.9222
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.1782,0.9222
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.3076
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.3076
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.3753,0.3753
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,temel KDV,0.516,0.516
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,faiz vergisi,0.694,0.694
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,GV tarife,0.7389,0.7389
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,kalan taşıt ÖTV,1.1247,1.1247
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.1782,1.1782
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.3076
+imf_politika,alt,dinamik_bas_3.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_3.0,2032,ÖİV,0.075,0.0
+imf_politika,ust,sabit_3.0,2032,taşıt ÖTV yumuşatma,0.75,0.0
+imf_politika,ust,sabit_3.0,2032,temel KDV,0.843,0.0
+imf_politika,ust,sabit_3.0,2032,faiz vergisi,1.915,0.0
+imf_politika,ust,sabit_3.0,2032,GV tarife,0.6704,0.0
+imf_politika,ust,sabit_3.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,sabit_3.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_3.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_3.0,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_3.0,2040,ÖİV,0.075,0.075
+imf_politika,ust,sabit_3.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_3.0,2040,temel KDV,0.843,0.843
+imf_politika,ust,sabit_3.0,2040,faiz vergisi,1.915,1.231
+imf_politika,ust,sabit_3.0,2040,GV tarife,0.6704,0.0
+imf_politika,ust,sabit_3.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,sabit_3.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_3.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_3.0,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_3.0,2050,ÖİV,0.075,0.075
+imf_politika,ust,sabit_3.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_3.0,2050,temel KDV,0.843,0.843
+imf_politika,ust,sabit_3.0,2050,faiz vergisi,1.915,1.231
+imf_politika,ust,sabit_3.0,2050,GV tarife,0.6704,0.0
+imf_politika,ust,sabit_3.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,sabit_3.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_3.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_3.0,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_3.5,2032,ÖİV,0.075,0.075
+imf_politika,ust,sabit_3.5,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_3.5,2032,temel KDV,0.843,0.843
+imf_politika,ust,sabit_3.5,2032,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_3.5,2032,GV tarife,0.6704,0.1934
+imf_politika,ust,sabit_3.5,2032,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,sabit_3.5,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_3.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_3.5,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_3.5,2040,ÖİV,0.075,0.075
+imf_politika,ust,sabit_3.5,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_3.5,2040,temel KDV,0.843,0.843
+imf_politika,ust,sabit_3.5,2040,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_3.5,2040,GV tarife,0.6704,0.1934
+imf_politika,ust,sabit_3.5,2040,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,sabit_3.5,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_3.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_3.5,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_3.5,2050,ÖİV,0.075,0.075
+imf_politika,ust,sabit_3.5,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_3.5,2050,temel KDV,0.843,0.843
+imf_politika,ust,sabit_3.5,2050,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_3.5,2050,GV tarife,0.6704,0.1934
+imf_politika,ust,sabit_3.5,2050,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,sabit_3.5,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_3.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_3.5,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_4.0,2032,ÖİV,0.075,0.075
+imf_politika,ust,sabit_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_4.0,2032,temel KDV,0.843,0.843
+imf_politika,ust,sabit_4.0,2032,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_4.0,2032,GV tarife,0.6704,0.6704
+imf_politika,ust,sabit_4.0,2032,kalan taşıt ÖTV,0.75,0.498
+imf_politika,ust,sabit_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_4.0,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_4.0,2040,ÖİV,0.075,0.075
+imf_politika,ust,sabit_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_4.0,2040,temel KDV,0.843,0.843
+imf_politika,ust,sabit_4.0,2040,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_4.0,2040,GV tarife,0.6704,0.6704
+imf_politika,ust,sabit_4.0,2040,kalan taşıt ÖTV,0.75,0.498
+imf_politika,ust,sabit_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_4.0,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_4.0,2050,ÖİV,0.075,0.075
+imf_politika,ust,sabit_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_4.0,2050,temel KDV,0.843,0.843
+imf_politika,ust,sabit_4.0,2050,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_4.0,2050,GV tarife,0.6704,0.6704
+imf_politika,ust,sabit_4.0,2050,kalan taşıt ÖTV,0.75,0.498
+imf_politika,ust,sabit_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,sabit_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_4.0,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_4.5,2032,ÖİV,0.075,0.075
+imf_politika,ust,sabit_4.5,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_4.5,2032,temel KDV,0.843,0.843
+imf_politika,ust,sabit_4.5,2032,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_4.5,2032,GV tarife,0.6704,0.6704
+imf_politika,ust,sabit_4.5,2032,kalan taşıt ÖTV,0.75,0.75
+imf_politika,ust,sabit_4.5,2032,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_politika,ust,sabit_4.5,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_4.5,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_4.5,2040,ÖİV,0.075,0.075
+imf_politika,ust,sabit_4.5,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_4.5,2040,temel KDV,0.843,0.843
+imf_politika,ust,sabit_4.5,2040,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_4.5,2040,GV tarife,0.6704,0.6704
+imf_politika,ust,sabit_4.5,2040,kalan taşıt ÖTV,0.75,0.75
+imf_politika,ust,sabit_4.5,2040,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_politika,ust,sabit_4.5,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_4.5,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,sabit_4.5,2050,ÖİV,0.075,0.075
+imf_politika,ust,sabit_4.5,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,sabit_4.5,2050,temel KDV,0.843,0.843
+imf_politika,ust,sabit_4.5,2050,faiz vergisi,1.915,1.915
+imf_politika,ust,sabit_4.5,2050,GV tarife,0.6704,0.6704
+imf_politika,ust,sabit_4.5,2050,kalan taşıt ÖTV,0.75,0.75
+imf_politika,ust,sabit_4.5,2050,petrol dayanıklı kola ÖTV,1.261,0.7229
+imf_politika,ust,sabit_4.5,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,sabit_4.5,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,ÖİV,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,temel KDV,0.843,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,faiz vergisi,1.915,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,GV tarife,0.6704,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,GV tarife,0.6704,0.0909
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,GV tarife,0.6704,0.0909
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,ÖİV,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,temel KDV,0.843,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,faiz vergisi,1.915,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,GV tarife,0.6704,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,GV tarife,0.6704,0.0909
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,GV tarife,0.6704,0.0909
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,kalan taşıt ÖTV,0.75,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_2.5_tavan_5.0,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,GV tarife,0.6704,0.6704
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,kalan taşıt ÖTV,0.75,0.1927
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,GV tarife,0.6704,0.6704
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,kalan taşıt ÖTV,0.75,0.1927
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,GV tarife,0.6704,0.6704
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,kalan taşıt ÖTV,0.75,0.1927
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_4.0,2050,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,GV tarife,0.6704,0.6704
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,kalan taşıt ÖTV,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,petrol dayanıklı kola ÖTV,1.261,0.0064
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2032,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,GV tarife,0.6704,0.6704
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,kalan taşıt ÖTV,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,petrol dayanıklı kola ÖTV,1.261,0.0064
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2040,iletişim kotası,0.075,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,ÖİV,0.075,0.075
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,taşıt ÖTV yumuşatma,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,temel KDV,0.843,0.843
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,faiz vergisi,1.915,1.915
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,GV tarife,0.6704,0.6704
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,kalan taşıt ÖTV,0.75,0.75
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,petrol dayanıklı kola ÖTV,1.261,0.0064
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,tütün alkol ÖTV,0.6377,0.0
+imf_politika,ust,dinamik_bas_3.5_tavan_5.0,2050,iletişim kotası,0.075,0.0

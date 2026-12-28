@@ -1,0 +1,20 @@
+ad,deger,etiket,kaynak
+hane tüketimi 2025,"21,122,404 milyon TL/yıl (aylık x 12)",resmi,"TÜİK HBA toplam tüketim, m2_haneler"
+büyüme baz 2026-2031,IMF WEO NGDP_RPCH,tahmin,"IMF WEO, data/raw/imf_weo_sdmx_TUR_20261218.csv"
+büyüme baz 2032-2050,"2031 IMF değeri (yüzde 4,01) sabit",varsayım,IMF ufku 2031'de bitiyor
+büyüme kötümser,"baz eksi 1,5 puan",varsayım,
+büyüme iyimser,"baz artı 1,0 puan",varsayım,
+enflasyon 2026-2031,IMF WEO PCPIPCH; GSYİH deflatörü = TÜFE,tahmin,IMF WEO; deflatör eşitliği varsayım
+enflasyon baz,2035'te yüzde 3'e doğrusal,varsayım,doktrin bandı yüzde 2-4 ortası
+enflasyon kötümser,2040'ta yüzde 8'e doğrusal,varsayım,
+enflasyon iyimser,2033'te yüzde 3'e doğrusal,varsayım,
+borç reel etkin faizi r baz/kötümser/iyimser,yüzde 3 / 5 / 2,varsayım,2015-2025 gerçekleşen reel etkin faiz yüksek enflasyon sürprizleri yüzünden negatif; projeksiyona taşınmadı
+faiz dışı denge (temel),"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 gerçekleşme (resmi) sabit tutuldu
+faiz dışı gider,"2025 değerinde sabit, % GSYİH",varsayım,HMB 2025 (resmi)
+stok-akış ayarı (sfa),0; duyarlılık -1 / +1 puan her yıl (yalnız baz),varsayım,"M1 tur 3: emanet, avans, kasa/banka 2019-2025 yılda -1,5 ile +2,1 puan"
+dolaylı vergi tabanı,GSYİH ile aynı oranda büyür (esneklik 1),varsayım,
+geçiş takvimi,"kayıp doğrusal, 7. yılda tam",varsayım,doktrin Yıl 7 (XLS 3. sayfa)
+ikame (rant ve arazi vergisi),0 (ikamesiz) ve 1 (tam ikame) iki uç,varsayım,arazi değeri N/A
+(b) geniş tanım kapsamı,kdv_dahilde + kdv_ithalde + otv_toplam + bsmv + sans + oiv + dijital + konaklama + dahilde_diger + gumruk + dis_ticaret_diger,resmi,HMB Muhasebat Detay2 2025; damga vergisi ve harçlar dışarıda (tüketim vergisi değil)
+(a) dar tanım kapsamı,"yaşam eşiği: gıda ve alkolsüz içecek, su ve enerji (konut grubunun hizmet payı), bilgi ve iletişim KDV'si + ÖİV; tek konut kirası KDV dışı",varsayım,"TANIMLAR T5 (a); kalem eşlemesi COICOP 2'li düzey, kaba"
+dağılım: vergi yansıması,"dolaylı verginin tamamı tüketiciye yansır; ÖTV ve BSMV gruplara eşlendi (petrol ve motorlu taşıt -> ulaştırma, alkol ve tütün -> 02, kola -> gıda, dayanıklı -> mobilya, ÖİV -> iletişim, BSMV -> sigorta ve finans, şans -> eğlence, konaklama -> lokanta)",varsayım,"gümrük, dijital hizmet ve ithalde KDV'nin hane dışı kısmı dağılıma girmedi"
